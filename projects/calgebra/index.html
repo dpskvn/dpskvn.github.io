@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="bg-paper text-ink font-sans scroll-smooth">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8" />
@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600&display=swap"
         rel="stylesheet" />
     <script>
         (function () {
@@ -31,73 +31,75 @@
     <link rel="stylesheet" href="/css/style.css" />
 </head>
 
-<body class="flex flex-col min-h-screen">
-    <header class="container mx-auto px-4 py-6 animate-slide-down-fade-in motion-reduce:animate-none">
-        <nav class="flex items-center justify-between">
-            <div class="flex items-center">
-                <a href="/index.html" class="flex items-center">
-                    <img src="/assets/logo.svg" alt="Logo" class="h-12 w-auto mr-4 dark:invert" />
-                    <ul>
-                        <li class="leading-tight font-display">
-                            Dino <strong class="font-bold">Paškvan</strong><br />
-                            <span class="text-sm text-muted font-mono font-normal">systems engineer &amp; developer</span>
-                        </li>
-                    </ul>
-                </a>
-            </div>
-            <div class="flex items-center space-x-5">
-                <a href="/blog/"
-                    class="font-mono text-sm text-muted hover:text-accent transition-colors duration-200">blog</a>
-                <button id="theme-toggle" type="button" aria-label="Toggle dark mode"
-                    class="inline-block opacity-60 hover:opacity-100 transition-opacity duration-200 cursor-pointer">
-                    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
-                        stroke-linecap="round" stroke-linejoin="round">
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/">
+                <img class="brand__mark" src="/assets/logo.svg" alt="" width="44" height="44" />
+                <span>
+                    <span class="brand__name">Dino Paškvan</span>
+                    <span class="brand__role">Systems engineer · Developer</span>
+                </span>
+            </a>
+            <nav class="keys" aria-label="Primary">
+                <a class="key" href="/#work">Work</a>
+                <a class="key" href="/blog/">Writing</a>
+                <a class="key" href="https://github.com/dpskvn" rel="me noopener">GitHub</a>
+                <a class="key" href="https://www.linkedin.com/in/dpaskvan/" rel="me noopener">LinkedIn</a>
+                <button id="theme-toggle" class="key" type="button" aria-label="Toggle dark mode">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
                         <path d="M12 2v8" />
                         <path d="M18.36 6.64a9 9 0 1 1-12.73 0" />
                     </svg>
                 </button>
-                <a href="https://www.linkedin.com/in/dpaskvan/" aria-label="LinkedIn Profile" target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-block opacity-60 hover:opacity-100 transition-opacity duration-200">
-                    <img src="/assets/icons/linkedin.svg" class="h-5 w-5 align-middle" alt="LinkedIn" />
-                </a>
-                <a href="https://github.com/dpskvn/calgebra" aria-label="View Project on GitHub" target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-block opacity-60 hover:opacity-100 transition-opacity duration-200">
-                    <img src="/assets/icons/github.svg" class="h-5 w-5 align-middle dark:invert" alt="GitHub" />
-                </a>
-            </div>
-        </nav>
+            </nav>
+        </div>
     </header>
 
-    <main class="container mx-auto px-4 py-6 flex-grow animate-fade-in-main opacity-0 motion-reduce:animate-none motion-reduce:opacity-100">
-        <section class="py-6">
-            <p class="font-mono text-sm text-accent mb-2 text-center">// projects / calgebra</p>
-            <h1 class="font-display text-3xl font-bold mb-4 text-center text-ink">calgebra</h1>
-            <h2 class="text-lg mb-8 text-center text-muted">A CLI tool to sync Algebra Bernays University's student
-                schedule to iCalendar format</h2>
-
-            <div class="max-w-4xl mx-auto space-y-5">
-                <div class="bg-surface rounded-md p-8 border border-line">
-                    <h3 class="font-mono text-lg font-semibold mb-4 text-ink">Description</h3>
-                    <p class="mb-6 text-muted">
-                        Calgebra is a command-line utility that helps Algebra University College students export
-                        their class schedule to the iCalendar (.ics) format.
-                        This allows students to import their academic schedule into various calendar applications
-                        like Google Calendar, Apple Calendar, or Microsoft Outlook.
-                    </p>
-                    <span class="font-mono text-xs text-muted tracking-wide">deno &middot; typescript &middot; cli
-                        tool &middot; icalendar</span>
+    <main class="wrap page">
+        <header class="liner-head">
+            <span class="stripes" aria-hidden="true"></span>
+            <div class="liner-head__body">
+                <div class="liner-head__text">
+                    <p class="eyebrow">Side A · Track A5</p>
+                    <h1 class="liner-title">calgebra</h1>
+                    <p class="liner-sub">A CLI tool to sync Algebra Bernays University&rsquo;s student schedule to
+                        iCalendar format.</p>
                 </div>
+            </div>
+            <dl class="meta">
+                <dt>Type</dt>
+                <dd>Command-line tool</dd>
+                <dt>Built with</dt>
+                <dd>Deno, TypeScript, iCalendar</dd>
+                <dt>License</dt>
+                <dd>MIT</dd>
+                <dt>Source</dt>
+                <dd><a href="https://github.com/dpskvn/calgebra" rel="noopener">github.com/dpskvn/calgebra</a></dd>
+            </dl>
+        </header>
 
-                <div class="bg-surface rounded-md p-8 border border-line">
-                    <h3 class="font-mono text-lg font-semibold mb-4 text-ink">Features</h3>
-                    <ul class="list-disc list-inside space-y-2 text-muted">
-                        <li>Secure login to Algebra's Infoeduka portal</li>
+        <div class="notes">
+            <section class="note">
+                <h2><span class="note__num">01</span>Description</h2>
+                <div class="rich">
+                    <p>Calgebra is a command-line utility that helps Algebra University College students export
+                        their class schedule to the iCalendar (.ics) format. This allows students to import their
+                        academic schedule into various calendar applications like Google Calendar, Apple Calendar,
+                        or Microsoft Outlook.</p>
+                </div>
+            </section>
+
+            <section class="note">
+                <h2><span class="note__num">02</span>Features</h2>
+                <div class="rich">
+                    <ul>
+                        <li>Secure login to Algebra&rsquo;s Infoeduka portal</li>
                         <li>Fetches scheduled classes</li>
                         <li>Converts schedule entries to iCalendar format</li>
                         <li>Generates a standard .ics file with:
-                            <ul class="list-disc list-inside ml-6 mt-2 space-y-1">
+                            <ul>
                                 <li>Class type and subject</li>
                                 <li>Start and end times</li>
                                 <li>Location (classroom)</li>
@@ -107,129 +109,105 @@
                         </li>
                     </ul>
                 </div>
+            </section>
 
-                <div class="bg-surface rounded-md p-8 border border-line">
-                    <h3 class="font-mono text-lg font-semibold mb-4 text-ink">Installation &amp; Usage</h3>
-                    <div class="mb-6">
-                        <h4 class="font-mono text-sm font-medium mb-2 text-muted">Prerequisites</h4>
-                        <ul class="list-disc list-inside text-muted">
-                            <li><a href="https://deno.land/" class="text-accent hover:underline" target="_blank"
-                                    rel="noopener">Deno</a> runtime installed on your system</li>
-                        </ul>
-                    </div>
+            <section class="note">
+                <h2><span class="note__num">03</span>Installation &amp; Usage</h2>
+                <div class="rich">
+                    <h3>Prerequisites</h3>
+                    <ul>
+                        <li><a href="https://deno.land/" rel="noopener">Deno</a> runtime installed on your system</li>
+                    </ul>
 
-                    <div class="mb-6">
-                        <h4 class="font-mono text-sm font-medium mb-2 text-muted">Installation</h4>
-                        <div class="bg-paper rounded-md p-4 font-mono text-sm text-ink border border-line">
-                            <code>git clone https://github.com/dpskvn/calgebra.git<br>cd calgebra</code>
-                        </div>
-                    </div>
+                    <h3>Installation</h3>
+                    <pre><code>git clone https://github.com/dpskvn/calgebra.git
+cd calgebra</code></pre>
 
-                    <div>
-                        <h4 class="font-mono text-sm font-medium mb-2 text-muted">Running the Tool</h4>
-                        <div class="bg-paper rounded-md p-4 mb-4 font-mono text-sm text-ink border border-line">
-                            <code>deno run --allow-net --allow-write main.ts</code>
-                        </div>
-                        <p class="mb-4 text-muted">The program will:</p>
-                        <ol class="list-decimal list-inside space-y-1 text-muted">
-                            <li>Prompt for your Algebra student credentials</li>
-                            <li>Connect to the student portal</li>
-                            <li>Fetch your schedule</li>
-                            <li>Generate an <code
-                                    class="bg-surface-hover px-1.5 py-0.5 rounded font-mono text-sm text-ink">algebra-schedule.ics</code>
-                                file in the current directory</li>
-                        </ol>
+                    <h3>Running the Tool</h3>
+                    <pre><code>deno run --allow-net --allow-write main.ts</code></pre>
+                    <p>The program will:</p>
+                    <ol>
+                        <li>Prompt for your Algebra student credentials</li>
+                        <li>Connect to the student portal</li>
+                        <li>Fetch your schedule</li>
+                        <li>Generate an <code>algebra-schedule.ics</code> file in the current directory</li>
+                    </ol>
 
-                        <h4 class="font-mono text-sm font-medium mt-6 mb-2 text-muted">Creating a Standalone
-                            Executable</h4>
-                        <div class="bg-paper rounded-md p-4 font-mono text-sm text-ink border border-line">
-                            <code>deno compile --allow-net --allow-write main.ts</code>
-                        </div>
-                        <p class="mt-2 text-muted">This will provide you with a standalone executable for your
-                            platform.</p>
-                    </div>
+                    <h3>Creating a Standalone Executable</h3>
+                    <pre><code>deno compile --allow-net --allow-write main.ts</code></pre>
+                    <p>This will provide you with a standalone executable for your platform.</p>
                 </div>
+            </section>
 
-                <div class="bg-surface rounded-md p-8 border border-line">
-                    <h3 class="font-mono text-lg font-semibold mb-4 text-ink">Technical Details</h3>
-
-                    <div class="mb-6">
-                        <h4 class="font-mono text-sm font-medium mb-2 text-muted">File Structure</h4>
-                        <div
-                            class="bg-paper rounded-md p-4 font-mono text-sm text-ink border border-line whitespace-pre">calgebra/
+            <section class="note">
+                <h2><span class="note__num">04</span>Technical Details</h2>
+                <div class="rich">
+                    <h3>File Structure</h3>
+                    <pre><code>calgebra/
 ├── main.ts        # Main application logic
 ├── main_test.ts   # Tests for the main application
 ├── date.ts        # Date parsing and formatting utilities
 ├── date_test.ts   # Tests for date parsing and formatting
-└── README.md</div>
-                    </div>
+└── README.md</code></pre>
 
-                    <div class="mb-6">
-                        <h4 class="font-mono text-sm font-medium mb-2 text-muted">API Endpoints Used</h4>
-                        <ul class="list-disc list-inside space-y-1 text-muted">
-                            <li>Login: <code
-                                    class="bg-surface-hover px-1.5 py-0.5 rounded font-mono text-sm text-ink">https://student.algebra.hr/digitalnareferada/api/login</code>
-                            </li>
-                            <li>Schedule: <code
-                                    class="bg-surface-hover px-1.5 py-0.5 rounded font-mono text-sm text-ink">https://student.algebra.hr/digitalnareferada/api/student/raspored/tjedni</code>
-                            </li>
-                        </ul>
-                    </div>
+                    <h3>API Endpoints Used</h3>
+                    <ul>
+                        <li>Login: <code>https://student.algebra.hr/digitalnareferada/api/login</code></li>
+                        <li>Schedule: <code>https://student.algebra.hr/digitalnareferada/api/student/raspored/tjedni</code></li>
+                    </ul>
 
-                    <div>
-                        <h4 class="font-mono text-sm font-medium mb-2 text-muted">Security</h4>
-                        <ul class="list-disc list-inside space-y-1 text-muted">
-                            <li>Passwords are securely prompted and not stored</li>
-                            <li>Credentials are only used for authentication with Algebra's servers</li>
-                            <li>No data is sent to third-party services</li>
-                        </ul>
-                    </div>
+                    <h3>Security</h3>
+                    <ul>
+                        <li>Passwords are securely prompted and not stored</li>
+                        <li>Credentials are only used for authentication with Algebra&rsquo;s servers</li>
+                        <li>No data is sent to third-party services</li>
+                    </ul>
                 </div>
+            </section>
 
-                <div class="bg-surface rounded-md p-8 border border-line">
-                    <h3 class="font-mono text-lg font-semibold mb-4 text-ink">Contributing &amp; License</h3>
-                    <p class="mb-4 text-muted">Pull requests are welcome. For major changes, please open an issue
-                        first to discuss what you would like to change.</p>
-
-                    <p class="mb-4 text-muted">You can run tests with:</p>
-                    <div class="bg-paper rounded-md p-4 mb-6 font-mono text-sm text-ink border border-line">
-                        <code>deno test</code>
-                    </div>
-
-                    <p class="text-muted">This project is licensed under the <a
-                            href="https://choosealicense.com/licenses/mit/" class="text-accent hover:underline"
-                            target="_blank" rel="noopener">MIT License</a>.</p>
+            <section class="note">
+                <h2><span class="note__num">05</span>Contributing &amp; License</h2>
+                <div class="rich">
+                    <p>Pull requests are welcome. For major changes, please open an issue first to discuss what you
+                        would like to change.</p>
+                    <p>You can run tests with:</p>
+                    <pre><code>deno test</code></pre>
+                    <p>This project is licensed under the <a href="https://choosealicense.com/licenses/mit/"
+                            rel="noopener">MIT License</a>.</p>
                 </div>
+            </section>
 
-                <div class="bg-surface rounded-md p-8 border border-line">
-                    <h3 class="font-mono text-lg font-semibold mb-4 text-ink">Acknowledgments &amp; Disclaimer</h3>
-                    <div class="mb-6">
-                        <h4 class="font-mono text-sm font-medium mb-2 text-muted">Acknowledgments</h4>
-                        <ul class="list-disc list-inside space-y-1 text-muted">
-                            <li>Thanks to Algebra Bernays University for providing the (undocumented) API</li>
-                            <li>Built with <a href="https://deno.land/" class="text-accent hover:underline"
-                                    target="_blank" rel="noopener">Deno</a></li>
-                        </ul>
-                    </div>
+            <section class="note">
+                <h2><span class="note__num">06</span>Acknowledgments &amp; Disclaimer</h2>
+                <div class="rich">
+                    <h3>Acknowledgments</h3>
+                    <ul>
+                        <li>Thanks to Algebra Bernays University for providing the (undocumented) API</li>
+                        <li>Built with <a href="https://deno.land/" rel="noopener">Deno</a></li>
+                    </ul>
 
-                    <div>
-                        <h4 class="font-mono text-sm font-medium mb-2 text-muted">Disclaimer</h4>
-                        <p class="text-muted">This is an unofficial tool and is not affiliated with Algebra Bernays
-                            University. Use at your own risk.</p>
-                    </div>
+                    <h3>Disclaimer</h3>
+                    <p>This is an unofficial tool and is not affiliated with Algebra Bernays University. Use at your
+                        own risk.</p>
                 </div>
+            </section>
+        </div>
 
-                <div class="text-center mt-10">
-                    <a href="/index.html" class="font-mono text-sm text-accent hover:underline">&larr; back to
-                        projects</a>
-                </div>
-            </div>
-        </section>
+        <nav class="trackbar" aria-label="Tracks">
+            <a class="key" href="/projects/svgynths/">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 6v12l-8-6zM21 6v12l-8-6z" /></svg>A4 svgynths
+            </a>
+            <a class="key" href="/#work">
+                Side A<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6v12l8-6zM13 6v12l8-6z" /></svg>
+            </a>
+        </nav>
     </main>
 
-    <footer
-        class="container mx-auto px-4 py-6 mt-0 border-t border-line text-center flex-shrink-0 animate-fade-in-footer opacity-0 motion-reduce:animate-none motion-reduce:opacity-100">
-        <small class="font-mono text-muted">&copy; 2026 Dino Paškvan</small>
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>&copy; 2026 Dino Paškvan</span>
+            <a href="/feed.xml">RSS</a>
+        </div>
     </footer>
     <script src="/assets/site.js" defer></script>
 </body>

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="bg-paper text-ink font-sans scroll-smooth">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8" />
@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600&display=swap"
         rel="stylesheet" />
     <script>
         (function () {
@@ -44,149 +44,229 @@
     </script>
 </head>
 
-<body class="flex flex-col min-h-screen">
-    <header class="container mx-auto px-4 py-6 animate-slide-down-fade-in motion-reduce:animate-none">
-        <nav class="flex items-center justify-between">
-            <div class="flex items-center">
-                <img src="/assets/logo.svg" alt="Logo" class="h-12 w-auto mr-4 dark:invert" />
-                <ul>
-                    <li class="leading-tight font-display">
-                        Dino <strong class="font-bold">Paškvan</strong><br />
-                        <span class="text-sm text-muted font-mono font-normal">systems engineer &amp; developer</span>
-                    </li>
-                </ul>
-            </div>
-            <div class="flex items-center space-x-5">
-                <a href="/blog/"
-                    class="font-mono text-sm text-muted hover:text-accent transition-colors duration-200">blog</a>
-                <button id="theme-toggle" type="button" aria-label="Toggle dark mode"
-                    class="inline-block opacity-60 hover:opacity-100 transition-opacity duration-200 cursor-pointer">
-                    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
-                        stroke-linecap="round" stroke-linejoin="round">
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/">
+                <img class="brand__mark" src="/assets/logo.svg" alt="" width="44" height="44" />
+                <span>
+                    <span class="brand__name">Dino Paškvan</span>
+                    <span class="brand__role">Systems engineer · Developer</span>
+                </span>
+            </a>
+            <nav class="keys" aria-label="Primary">
+                <a class="key" href="/#work">Work</a>
+                <a class="key" href="/blog/">Writing</a>
+                <a class="key" href="https://github.com/dpskvn" rel="me noopener">GitHub</a>
+                <a class="key" href="https://www.linkedin.com/in/dpaskvan/" rel="me noopener">LinkedIn</a>
+                <button id="theme-toggle" class="key" type="button" aria-label="Toggle dark mode">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
                         <path d="M12 2v8" />
                         <path d="M18.36 6.64a9 9 0 1 1-12.73 0" />
                     </svg>
                 </button>
-                <a href="https://www.linkedin.com/in/dpaskvan/" aria-label="LinkedIn Profile" target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-block opacity-60 hover:opacity-100 transition-opacity duration-200">
-                    <img src="/assets/icons/linkedin.svg" class="h-5 w-5 align-middle" alt="LinkedIn" />
-                </a>
-                <a href="https://github.com/dpskvn" aria-label="View Project on GitHub" target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-block opacity-60 hover:opacity-100 transition-opacity duration-200">
-                    <img src="/assets/icons/github.svg" class="h-5 w-5 align-middle dark:invert" alt="GitHub" />
-                </a>
-            </div>
-        </nav>
+            </nav>
+        </div>
     </header>
 
-    <main class="container mx-auto px-4 py-6 flex-grow animate-fade-in-main opacity-0 motion-reduce:animate-none motion-reduce:opacity-100">
-        <section class="py-6">
-            <div class="max-w-2xl mx-auto rounded-md border border-line bg-surface overflow-hidden">
-                <div class="flex items-center gap-1.5 px-4 py-3 border-b border-line">
-                    <span class="h-2.5 w-2.5 rounded-full bg-line"></span>
-                    <span class="h-2.5 w-2.5 rounded-full bg-line"></span>
-                    <span class="h-2.5 w-2.5 rounded-full bg-line"></span>
-                    <span class="ml-2 font-mono text-xs text-muted">dino@paskvan.eu</span>
+    <main class="wrap">
+        <h1 class="visually-hidden">Dino Paškvan, systems engineer and developer</h1>
+
+        <section id="work" class="deck-grid" aria-labelledby="side-a">
+            <div class="deck" data-deck>
+                <div class="deck__top">
+                    <span class="deck__caption">Deck A · Play</span>
+                    <div class="counter" aria-hidden="true">
+                        <span class="deck__caption">Counter</span>
+                        <span class="counter__digits">
+                            <span class="counter__digit" data-digit>0</span><span class="counter__digit" data-digit>0</span><span class="counter__digit" data-digit>0</span>
+                        </span>
+                    </div>
                 </div>
-                <pre class="p-5 font-mono text-sm text-ink leading-relaxed overflow-x-auto"><code id="hero-terminal-output" data-lines='["$ whoami", "Dino Paškvan — systems engineer &amp; developer", "$ cat interests.txt", "kubernetes, embedded systems, synths, tiny CLIs"]'></code><span class="inline-block w-2 h-4 bg-accent align-middle animate-cursor-blink motion-reduce:hidden"></span></pre>
+
+                <div class="well">
+                    <svg class="cassette" viewBox="0 0 400 254" aria-hidden="true">
+                        <defs>
+                            <clipPath id="cassette-window">
+                                <rect x="92" y="68" width="216" height="58" rx="29" />
+                            </clipPath>
+                        </defs>
+                        <rect x="2" y="2" width="396" height="250" rx="14" fill="#F1F0EC" stroke="#CFCDC6" stroke-width="2" />
+                        <path d="M68 252 L90 198 L310 198 L332 252 Z" fill="#CFCDC6" />
+                        <circle cx="112" cy="234" r="6" fill="#0B0B0C" />
+                        <circle cx="288" cy="234" r="6" fill="#0B0B0C" />
+                        <rect x="138" y="222" width="22" height="16" rx="2" fill="#0B0B0C" />
+                        <rect x="187" y="220" width="26" height="20" rx="2" fill="#0B0B0C" />
+                        <rect x="240" y="222" width="22" height="16" rx="2" fill="#0B0B0C" />
+                        <circle cx="16" cy="16" r="5" fill="#CFCDC6" />
+                        <circle cx="384" cy="16" r="5" fill="#CFCDC6" />
+                        <circle cx="16" cy="238" r="5" fill="#CFCDC6" />
+                        <circle cx="384" cy="238" r="5" fill="#CFCDC6" />
+                        <circle cx="200" cy="210" r="4" fill="#F1F0EC" />
+                        <rect x="24" y="20" width="352" height="164" rx="6" fill="#F2C230" />
+                        <rect x="24" y="146" width="352" height="12" fill="#1A1A1A" />
+                        <rect x="24" y="160" width="352" height="6" fill="#FFFFFF" />
+                        <text x="40" y="44" fill="#1A1A1A" font-family="'Barlow Semi Condensed', sans-serif" font-size="15" font-weight="600" letter-spacing="2">DINO PAŠKVAN</text>
+                        <text x="40" y="58" fill="#1A1A1A" font-family="'Barlow Semi Condensed', sans-serif" font-size="9" font-weight="500" letter-spacing="1.6">SYSTEMS ENGINEER · DEVELOPER</text>
+                        <text x="362" y="54" fill="#1A1A1A" font-family="'Barlow Semi Condensed', sans-serif" font-size="34" font-weight="600" text-anchor="end">A</text>
+                        <text x="40" y="141" fill="#1A1A1A" font-family="'Barlow Semi Condensed', sans-serif" font-size="10" font-weight="600" letter-spacing="1.4" data-label-track>A1 · WALLETCAST</text>
+                        <text x="362" y="141" fill="#1A1A1A" font-family="'Barlow Semi Condensed', sans-serif" font-size="10" font-weight="600" letter-spacing="1.4" text-anchor="end">C-60</text>
+                        <g clip-path="url(#cassette-window)">
+                            <rect x="92" y="68" width="216" height="58" fill="#2B2B2E" />
+                            <circle class="spool" cx="126" cy="97" r="55" fill="#5A4433" data-spool="left" />
+                            <circle class="spool" cx="274" cy="97" r="17" fill="#5A4433" data-spool="right" />
+                            <g class="hub" data-hub>
+                                <circle cx="126" cy="97" r="15" fill="#F1F0EC" />
+                                <circle cx="126" cy="97" r="9" fill="#2B2B2E" />
+                                <g fill="#F1F0EC">
+                                    <rect x="124" y="88" width="4" height="4" />
+                                    <rect x="124" y="88" width="4" height="4" transform="rotate(60 126 97)" />
+                                    <rect x="124" y="88" width="4" height="4" transform="rotate(120 126 97)" />
+                                    <rect x="124" y="88" width="4" height="4" transform="rotate(180 126 97)" />
+                                    <rect x="124" y="88" width="4" height="4" transform="rotate(240 126 97)" />
+                                    <rect x="124" y="88" width="4" height="4" transform="rotate(300 126 97)" />
+                                </g>
+                            </g>
+                            <g class="hub" data-hub>
+                                <circle cx="274" cy="97" r="15" fill="#F1F0EC" />
+                                <circle cx="274" cy="97" r="9" fill="#2B2B2E" />
+                                <g fill="#F1F0EC">
+                                    <rect x="272" y="88" width="4" height="4" />
+                                    <rect x="272" y="88" width="4" height="4" transform="rotate(60 274 97)" />
+                                    <rect x="272" y="88" width="4" height="4" transform="rotate(120 274 97)" />
+                                    <rect x="272" y="88" width="4" height="4" transform="rotate(180 274 97)" />
+                                    <rect x="272" y="88" width="4" height="4" transform="rotate(240 274 97)" />
+                                    <rect x="272" y="88" width="4" height="4" transform="rotate(300 274 97)" />
+                                </g>
+                            </g>
+                        </g>
+                        <rect x="92" y="68" width="216" height="58" rx="29" fill="none" stroke="#CFCDC6" stroke-width="3" />
+                    </svg>
+                </div>
+
+                <div class="transport">
+                    <button class="key" type="button" data-rew hidden>
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 6v12l-8-6zM21 6v12l-8-6z" /></svg>Rew
+                    </button>
+                    <a class="key key--label" href="/projects/walletcast/" data-play>
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z" /></svg><span data-play-label>Open</span>
+                    </a>
+                    <button class="key" type="button" data-ff hidden>
+                        FF<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6v12l8-6zM13 6v12l8-6z" /></svg>
+                    </button>
+                </div>
+
+                <div>
+                    <p class="now__meta" data-now-meta>Track A1 · Swift · iOS · Coming soon</p>
+                    <h2 class="now__title" data-now-title>WalletCast</h2>
+                    <p class="now__desc" data-now-desc>See your balance months ahead. An app for iPhone and iPad.</p>
+                </div>
+            </div>
+
+            <div class="jcard">
+                <span class="stripes" aria-hidden="true"></span>
+                <div class="jcard__body">
+                    <div class="jcard__head">
+                        <h2 id="side-a">Side A · Work</h2>
+                        <span class="caps">C-60</span>
+                    </div>
+                    <ol class="tracks">
+                        <li>
+                            <a class="track is-cued" href="/projects/walletcast/" data-track data-num="1" data-count="000"
+                                data-name="WalletCast" data-stack="Swift · iOS" data-status="Coming soon" data-cta="Open"
+                                data-desc="See your balance months ahead. An app for iPhone and iPad.">
+                                <span class="track__num">A1</span>
+                                <span class="track__text">
+                                    <span class="track__name">WalletCast</span>
+                                    <span class="track__desc">Balance forecasts for iPhone and iPad</span>
+                                </span>
+                                <span class="track__dot" title="Coming soon"></span>
+                                <span class="track__count">000</span>
+                            </a>
+                        </li>
+                        <li>
+                            <div class="track" data-track data-num="2" data-count="112" data-name="Stele"
+                                data-stack="Go · JS · k8s" data-status="In progress"
+                                data-desc="A homelab dashboard for Kubernetes. Still being recorded.">
+                                <span class="track__num">A2</span>
+                                <span class="track__text">
+                                    <span class="track__name">Stele</span>
+                                    <span class="track__desc">Homelab dashboard for Kubernetes · in progress</span>
+                                </span>
+                                <span class="track__dot" title="In progress"></span>
+                                <span class="track__count">112</span>
+                            </div>
+                        </li>
+                        <li>
+                            <a class="track" href="https://www.npmjs.com/package/express-sse" data-track data-num="3"
+                                data-count="245" data-name="express-sse" data-stack="JS · TS · Node" data-status="On npm"
+                                data-cta="Open on npm"
+                                data-desc="Express middleware for quick, easy server-sent events.">
+                                <span class="track__num">A3</span>
+                                <span class="track__text">
+                                    <span class="track__name">express-sse</span>
+                                    <span class="track__desc">Server-sent events middleware for Express</span>
+                                </span>
+                                <span class="track__dot track__dot--on" title="Available"></span>
+                                <span class="track__count">245</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="track" href="/projects/svgynths/" data-track data-num="4" data-count="371"
+                                data-name="svgynths" data-stack="JS · SVG" data-status="Experiment" data-cta="Open"
+                                data-desc="Interactive SVG synthesizer icons. An experiment.">
+                                <span class="track__num">A4</span>
+                                <span class="track__text">
+                                    <span class="track__name">svgynths</span>
+                                    <span class="track__desc">Playable SVG synthesizers</span>
+                                </span>
+                                <span class="track__dot track__dot--on" title="Available"></span>
+                                <span class="track__count">371</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="track" href="/projects/calgebra/" data-track data-num="5" data-count="488"
+                                data-name="calgebra" data-stack="TS · Deno" data-status="Open source" data-cta="Open"
+                                data-desc="Fixing something that shouldn't need fixing: a student schedule, exported to your calendar.">
+                                <span class="track__num">A5</span>
+                                <span class="track__text">
+                                    <span class="track__name">calgebra</span>
+                                    <span class="track__desc">Student schedule to iCalendar, from the command line</span>
+                                </span>
+                                <span class="track__dot track__dot--on" title="Available"></span>
+                                <span class="track__count">488</span>
+                            </a>
+                        </li>
+                    </ol>
+                </div>
             </div>
         </section>
 
-        <section id="projects" class="py-6">
-            <p class="font-mono text-sm text-accent mb-2">// projects</p>
-            <h2 class="font-display text-2xl font-semibold mb-8">Things I've made</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-                <article
-                    class="bg-surface rounded-md p-6 flex flex-col border border-line transition-colors duration-200 ease-in-out hover:border-accent hover:bg-surface-hover">
-                    <h3 class="font-mono text-lg font-semibold text-ink mb-2">
-                        <span class="inline-block h-1.5 w-1.5 rounded-full bg-accent mr-2 align-middle" aria-hidden="true"></span>walletcast
-                    </h3>
-                    <p class="text-muted mb-6">
-                        See your balance months ahead &mdash; an iPhone and iPad app
-                    </p>
-                    <footer class="mt-auto pt-4 flex justify-between items-end border-t border-line">
-                        <span class="font-mono text-xs text-muted tracking-wide">swift &middot; ios</span>
-                        <a href="/projects/walletcast/"
-                            class="font-mono text-sm text-accent hover:underline">learn more &rarr;</a>
-                    </footer>
-                </article>
-                <article
-                    class="bg-surface rounded-md p-6 flex flex-col border border-line transition-colors duration-200 ease-in-out hover:border-accent hover:bg-surface-hover">
-                    <h3 class="font-mono text-lg font-semibold text-ink mb-2">
-                        <span class="inline-block h-1.5 w-1.5 rounded-full bg-muted mr-2 align-middle" aria-hidden="true"></span>stele
-                    </h3>
-                    <p class="text-muted mb-6">
-                        Homelab dashboard for Kubernetes
-                    </p>
-                    <footer class="mt-auto pt-4 flex justify-between items-end border-t border-line">
-                        <span class="font-mono text-xs text-muted tracking-wide">go &middot; js &middot; k8s</span>
-                        <span class="font-mono text-sm text-muted cursor-not-allowed">coming soon</span>
-                    </footer>
-                </article>
-                <article
-                    class="bg-surface rounded-md p-6 flex flex-col border border-line transition-colors duration-200 ease-in-out hover:border-accent hover:bg-surface-hover">
-                    <h3 class="font-mono text-lg font-semibold text-ink mb-2">
-                        <span class="inline-block h-1.5 w-1.5 rounded-full bg-accent mr-2 align-middle" aria-hidden="true"></span>express-sse
-                    </h3>
-                    <p class="text-muted mb-6">
-                        An Express middleware for quick'n'easy server-sent
-                        events
-                    </p>
-                    <footer class="mt-auto pt-4 flex justify-between items-end border-t border-line">
-                        <span class="font-mono text-xs text-muted tracking-wide">js &middot; ts &middot; node</span>
-                        <a href="https://www.npmjs.com/package/express-sse"
-                            class="font-mono text-sm text-accent hover:underline">learn more &rarr;</a>
-                    </footer>
-                </article>
-                <article
-                    class="bg-surface rounded-md p-6 flex flex-col border border-line transition-colors duration-200 ease-in-out hover:border-accent hover:bg-surface-hover">
-                    <h3 class="font-mono text-lg font-semibold text-ink mb-2">
-                        <span class="inline-block h-1.5 w-1.5 rounded-full bg-accent mr-2 align-middle" aria-hidden="true"></span>svgynths
-                    </h3>
-                    <p class="text-muted mb-6">
-                        Interactive SVG synth icons &mdash; an experiment
-                    </p>
-                    <footer class="mt-auto pt-4 flex justify-between items-end border-t border-line">
-                        <span class="font-mono text-xs text-muted tracking-wide">js &middot; svg</span>
-                        <a href="/projects/svgynths/"
-                            class="font-mono text-sm text-accent hover:underline">learn more &rarr;</a>
-                    </footer>
-                </article>
-                <article
-                    class="bg-surface rounded-md p-6 flex flex-col border border-line transition-colors duration-200 ease-in-out hover:border-accent hover:bg-surface-hover">
-                    <h3 class="font-mono text-lg font-semibold text-ink mb-2">
-                        <span class="inline-block h-1.5 w-1.5 rounded-full bg-accent mr-2 align-middle" aria-hidden="true"></span>calgebra
-                    </h3>
-                    <p class="text-muted mb-6">
-                        Fixing something that shouldn't need fixing
-                    </p>
-                    <footer class="mt-auto pt-4 flex justify-between items-end border-t border-line">
-                        <span class="font-mono text-xs text-muted tracking-wide">ts &middot; deno</span>
-                        <a href="/projects/calgebra/"
-                            class="font-mono text-sm text-accent hover:underline">learn more &rarr;</a>
-                    </footer>
-                </article>
-            </div>
-        </section>
-
-        <section id="blog" class="py-6">
-            <p class="font-mono text-sm text-accent mb-2">// blog</p>
-            <h2 class="font-display text-2xl font-semibold mb-8">Latest writing</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-                <!-- BLOG_POSTS_START -->
-                <p class="font-mono text-sm text-muted">// no posts yet</p>
-                <!-- BLOG_POSTS_END -->
-            </div>
-            <div class="mt-6">
-                <a href="/blog/" class="font-mono text-sm text-accent hover:underline">all posts &rarr;</a>
+        <section class="jcard jcard--wide" aria-labelledby="side-b">
+            <span class="stripes" aria-hidden="true"></span>
+            <div class="jcard__body">
+                <div class="jcard__head">
+                    <h2 id="side-b">Side B · Writing</h2>
+                    <a class="caps" href="/feed.xml">RSS</a>
+                </div>
+                <ol class="tracks">
+                    <!-- BLOG_POSTS_START -->
+                    <li class="track track--blank">Blank tape. Nothing recorded yet.</li>
+                    <!-- BLOG_POSTS_END -->
+                </ol>
+                <div class="jcard__foot">
+                    <a class="key" href="/blog/">All writing</a>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer class="container mx-auto px-4 py-6 mt-0 text-center flex-shrink-0 animate-fade-in-footer opacity-0 motion-reduce:animate-none motion-reduce:opacity-100">
-        <small class="font-mono text-muted">&copy; 2026 Dino Paškvan</small>
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>&copy; 2026 Dino Paškvan</span>
+            <a href="/feed.xml">RSS</a>
+        </div>
     </footer>
     <script src="/assets/site.js" defer></script>
 </body>

@@ -50,55 +50,45 @@ function loadPosts() {
 }
 
 function headerNav() {
-  return `    <header class="container mx-auto px-4 py-6 animate-slide-down-fade-in motion-reduce:animate-none">
-        <nav class="flex items-center justify-between">
-            <div class="flex items-center">
-                <a href="/index.html" class="flex items-center">
-                    <img src="/assets/logo.svg" alt="Logo" class="h-12 w-auto mr-4 dark:invert" />
-                    <ul>
-                        <li class="leading-tight font-display">
-                            Dino <strong class="font-bold">Paškvan</strong><br />
-                            <span class="text-sm text-muted font-mono font-normal">systems engineer &amp; developer</span>
-                        </li>
-                    </ul>
-                </a>
-            </div>
-            <div class="flex items-center space-x-5">
-                <a href="/blog/" class="font-mono text-sm text-muted hover:text-accent transition-colors duration-200">blog</a>
-                <button id="theme-toggle" type="button" aria-label="Toggle dark mode"
-                    class="inline-block opacity-60 hover:opacity-100 transition-opacity duration-200 cursor-pointer">
-                    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
-                        stroke-linecap="round" stroke-linejoin="round">
+  return `    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/">
+                <img class="brand__mark" src="/assets/logo.svg" alt="" width="44" height="44" />
+                <span>
+                    <span class="brand__name">Dino Paškvan</span>
+                    <span class="brand__role">Systems engineer · Developer</span>
+                </span>
+            </a>
+            <nav class="keys" aria-label="Primary">
+                <a class="key" href="/#work">Work</a>
+                <a class="key" href="/blog/" aria-current="page">Writing</a>
+                <a class="key" href="https://github.com/dpskvn" rel="me noopener">GitHub</a>
+                <a class="key" href="https://www.linkedin.com/in/dpaskvan/" rel="me noopener">LinkedIn</a>
+                <button id="theme-toggle" class="key" type="button" aria-label="Toggle dark mode">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
                         <path d="M12 2v8" />
                         <path d="M18.36 6.64a9 9 0 1 1-12.73 0" />
                     </svg>
                 </button>
-                <a href="https://www.linkedin.com/in/dpaskvan/" aria-label="LinkedIn Profile" target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-block opacity-60 hover:opacity-100 transition-opacity duration-200">
-                    <img src="/assets/icons/linkedin.svg" class="h-5 w-5 align-middle" alt="LinkedIn" />
-                </a>
-                <a href="https://github.com/dpskvn" aria-label="View GitHub Profile" target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-block opacity-60 hover:opacity-100 transition-opacity duration-200">
-                    <img src="/assets/icons/github.svg" class="h-5 w-5 align-middle dark:invert" alt="GitHub" />
-                </a>
-            </div>
-        </nav>
+            </nav>
+        </div>
     </header>`;
 }
 
 function footer() {
-  return `    <footer
-        class="container mx-auto px-4 py-6 mt-0 border-t border-line text-center flex-shrink-0 animate-fade-in-footer opacity-0 motion-reduce:animate-none motion-reduce:opacity-100">
-        <small class="font-mono text-muted">&copy; 2026 Dino Paškvan</small>
+  return `    <footer class="site-footer">
+        <div class="wrap">
+            <span>&copy; 2026 Dino Paškvan</span>
+            <a href="/feed.xml">RSS</a>
+        </div>
     </footer>`;
 }
 
 function page({ title, description, url, body }) {
   const desc = description || "Notes on systems and software.";
   return `<!doctype html>
-<html lang="en" class="bg-paper text-ink font-sans scroll-smooth">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8" />
@@ -118,7 +108,7 @@ function page({ title, description, url, body }) {
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600&display=swap"
         rel="stylesheet" />
     <script>
         (function () {
@@ -130,7 +120,7 @@ function page({ title, description, url, body }) {
     <link rel="stylesheet" href="/css/style.css" />
 </head>
 
-<body class="flex flex-col min-h-screen">
+<body>
 ${headerNav()}
 
 ${body}
@@ -143,26 +133,31 @@ ${footer()}
 `;
 }
 
-function postPage(post) {
-  const tagList = post.tags.length
-    ? `<span class="font-mono text-xs text-muted tracking-wide">${post.tags.join(" &middot; ")}</span>`
-    : "";
-  const body = `    <main class="container mx-auto px-4 py-6 flex-grow animate-fade-in-main opacity-0 motion-reduce:animate-none motion-reduce:opacity-100">
-        <section class="py-6">
-            <p class="font-mono text-sm text-accent mb-2 text-center">// blog / ${post.slug}</p>
-            <h1 class="font-display text-3xl font-bold mb-3 text-center text-ink">${post.title}</h1>
-            <p class="font-mono text-sm text-muted text-center mb-8">${formatDate(post.date)}</p>
+// Posts are side B of the tape: newest first, B1 at the top.
+const trackNumber = (index) => `B${index + 1}`;
 
-            <div class="max-w-3xl mx-auto">
-                <article class="bg-surface rounded-md p-8 border border-line prose-site prose">
-${post.html}
-                </article>
-                ${tagList ? `<div class="mt-6">${tagList}</div>` : ""}
-                <div class="text-center mt-10">
-                    <a href="/blog/" class="font-mono text-sm text-accent hover:underline">&larr; back to blog</a>
+function postPage(post, index) {
+  const tagList = post.tags.length ? `\n                    <p class="tags">${post.tags.join(" &middot; ")}</p>` : "";
+  const body = `    <main class="wrap page">
+        <header class="liner-head liner-head--compact">
+            <span class="stripes" aria-hidden="true"></span>
+            <div class="liner-head__body">
+                <div class="liner-head__text">
+                    <p class="eyebrow">Side B &middot; Track ${trackNumber(index)} &middot; ${formatDate(post.date)}</p>
+                    <h1 class="liner-title">${post.title}</h1>${post.description ? `\n                    <p class="liner-sub">${post.description}</p>` : ""}
                 </div>
             </div>
-        </section>
+        </header>
+
+        <article class="doc rich">
+${post.html}${tagList}
+        </article>
+
+        <nav class="trackbar" aria-label="Writing">
+            <a class="key" href="/blog/">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 6v12l-8-6zM21 6v12l-8-6z" /></svg>Side B
+            </a>
+        </nav>
     </main>`;
   return page({
     title: post.title,
@@ -172,49 +167,65 @@ ${post.html}
   });
 }
 
-function postCard(post) {
-  return `                <article class="bg-surface rounded-md p-6 flex flex-col border border-l-2 border-line border-l-accent transition-colors duration-200 ease-in-out hover:border-accent hover:bg-surface-hover">
-                    <p class="font-mono text-xs text-muted mb-2">[${formatDate(post.date)}]</p>
-                    <h3 class="font-mono text-lg font-semibold text-ink mb-2">${post.title}</h3>
-                    <p class="text-muted mb-6">${post.description}</p>
-                    <footer class="mt-auto pt-4 flex justify-between items-end border-t border-line">
-                        ${post.tags.length ? `<span class="font-mono text-xs text-muted tracking-wide">${post.tags.join(" &middot; ")}</span>` : "<span></span>"}
-                        <a href="/blog/${post.slug}/" class="font-mono text-sm text-accent hover:underline">read &rarr;</a>
-                    </footer>
-                </article>`;
+function postRow(post, index) {
+  return `                    <li>
+                        <a class="track" href="/blog/${post.slug}/">
+                            <span class="track__num">${trackNumber(index)}</span>
+                            <span class="track__text">
+                                <span class="track__name">${post.title}</span>${post.description ? `\n                                <span class="track__desc">${post.description}</span>` : ""}
+                            </span>
+                            <span class="track__count">${formatDate(post.date)}</span>
+                        </a>
+                    </li>`;
 }
 
+const BLANK_ROW = `                    <li class="track track--blank">Blank tape. Nothing recorded yet.</li>`;
+
 function blogIndexPage(posts) {
-  const cards = posts.length
-    ? posts.map((p) => postCard(p)).join("\n")
-    : `                <p class="font-mono text-sm text-muted">// no posts yet</p>`;
-  const body = `    <main class="container mx-auto px-4 py-6 flex-grow animate-fade-in-main opacity-0 motion-reduce:animate-none motion-reduce:opacity-100">
-        <section class="py-6">
-            <p class="font-mono text-sm text-accent mb-2">// blog</p>
-            <h2 class="font-display text-2xl font-semibold mb-8">Things I've written</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-${cards}
+  const rows = posts.length ? posts.map((p, i) => postRow(p, i)).join("\n") : BLANK_ROW;
+  const body = `    <main class="wrap page">
+        <header class="liner-head liner-head--compact">
+            <span class="stripes" aria-hidden="true"></span>
+            <div class="liner-head__body">
+                <div class="liner-head__text">
+                    <p class="eyebrow">Side B</p>
+                    <h1 class="liner-title">Writing</h1>
+                    <p class="liner-sub">Notes on systems and software.</p>
+                </div>
             </div>
-            <div class="mt-8">
-                <a href="/index.html" class="font-mono text-sm text-accent hover:underline">&larr; back home</a>
+        </header>
+
+        <section class="jcard" aria-label="Posts">
+            <div class="jcard__body">
+                <div class="jcard__head">
+                    <h2>Track list</h2>
+                    <a class="caps" href="/feed.xml">RSS</a>
+                </div>
+                <ol class="tracks">
+${rows}
+                </ol>
             </div>
         </section>
+
+        <nav class="trackbar" aria-label="Tracks">
+            <a class="key" href="/#work">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 6v12l-8-6zM21 6v12l-8-6z" /></svg>Side A
+            </a>
+        </nav>
     </main>`;
   return page({ title: "Blog", description: "Notes on systems and software.", url: "https://paskvan.eu/blog/", body });
 }
 
 function updateHomepage(posts) {
   const html = fs.readFileSync(HOME_FILE, "utf8");
-  const latest = posts.slice(0, 3);
-  const cards = latest.length
-    ? latest.map((p) => postCard(p)).join("\n")
-    : `                <p class="font-mono text-sm text-muted">// no posts yet</p>`;
+  const latest = posts.slice(0, 5);
+  const rows = latest.length ? latest.map((p, i) => postRow(p, i)).join("\n") : BLANK_ROW;
   const marker = /<!-- BLOG_POSTS_START -->[\s\S]*<!-- BLOG_POSTS_END -->/;
   if (!marker.test(html)) {
     console.warn("index.html has no BLOG_POSTS markers; skipping homepage update.");
     return;
   }
-  const updated = html.replace(marker, `<!-- BLOG_POSTS_START -->\n${cards}\n                <!-- BLOG_POSTS_END -->`);
+  const updated = html.replace(marker, `<!-- BLOG_POSTS_START -->\n${rows}\n                    <!-- BLOG_POSTS_END -->`);
   fs.writeFileSync(HOME_FILE, updated);
 }
 
@@ -279,11 +290,11 @@ function main() {
   fs.rmSync(BLOG_DIR, { recursive: true, force: true });
   fs.mkdirSync(BLOG_DIR, { recursive: true });
 
-  for (const post of posts) {
+  posts.forEach((post, index) => {
     const dir = path.join(BLOG_DIR, post.slug);
     fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, "index.html"), postPage(post));
-  }
+    fs.writeFileSync(path.join(dir, "index.html"), postPage(post, index));
+  });
 
   fs.writeFileSync(path.join(BLOG_DIR, "index.html"), blogIndexPage(posts));
   updateHomepage(posts);

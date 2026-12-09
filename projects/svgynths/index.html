@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="bg-paper text-ink font-sans scroll-smooth">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8" />
@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600&display=swap"
         rel="stylesheet" />
     <script>
         (function () {
@@ -31,117 +31,116 @@
     <link rel="stylesheet" href="/css/style.css" />
 </head>
 
-<body class="flex flex-col min-h-screen">
-    <header class="container mx-auto px-4 py-6 animate-slide-down-fade-in motion-reduce:animate-none">
-        <nav class="flex items-center justify-between">
-            <div class="flex items-center">
-                <a href="/index.html" class="flex items-center">
-                    <img src="/assets/logo.svg" alt="Logo" class="h-12 w-auto mr-4 dark:invert" />
-                    <ul>
-                        <li class="leading-tight font-display">
-                            Dino <strong class="font-bold">Paškvan</strong><br />
-                            <span class="text-sm text-muted font-mono font-normal">systems engineer &amp; developer</span>
-                        </li>
-                    </ul>
-                </a>
-            </div>
-            <div class="flex items-center space-x-5">
-                <a href="/blog/"
-                    class="font-mono text-sm text-muted hover:text-accent transition-colors duration-200">blog</a>
-                <button id="theme-toggle" type="button" aria-label="Toggle dark mode"
-                    class="inline-block opacity-60 hover:opacity-100 transition-opacity duration-200 cursor-pointer">
-                    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
-                        stroke-linecap="round" stroke-linejoin="round">
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/">
+                <img class="brand__mark" src="/assets/logo.svg" alt="" width="44" height="44" />
+                <span>
+                    <span class="brand__name">Dino Paškvan</span>
+                    <span class="brand__role">Systems engineer · Developer</span>
+                </span>
+            </a>
+            <nav class="keys" aria-label="Primary">
+                <a class="key" href="/#work">Work</a>
+                <a class="key" href="/blog/">Writing</a>
+                <a class="key" href="https://github.com/dpskvn" rel="me noopener">GitHub</a>
+                <a class="key" href="https://www.linkedin.com/in/dpaskvan/" rel="me noopener">LinkedIn</a>
+                <button id="theme-toggle" class="key" type="button" aria-label="Toggle dark mode">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
                         <path d="M12 2v8" />
                         <path d="M18.36 6.64a9 9 0 1 1-12.73 0" />
                     </svg>
                 </button>
-                <a href="https://www.linkedin.com/in/dpaskvan/" aria-label="LinkedIn Profile" target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-block opacity-60 hover:opacity-100 transition-opacity duration-200">
-                    <img src="/assets/icons/linkedin.svg" class="h-5 w-5 align-middle" alt="LinkedIn" />
-                </a>
-                <a href="https://github.com/dpskvn/svgynths" aria-label="View Project on GitHub" target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-block opacity-60 hover:opacity-100 transition-opacity duration-200">
-                    <img src="/assets/icons/github.svg" class="h-5 w-5 align-middle dark:invert" alt="GitHub" />
-                </a>
-            </div>
-        </nav>
+            </nav>
+        </div>
     </header>
 
-    <main class="container mx-auto px-4 py-6 flex-grow animate-fade-in-main opacity-0 motion-reduce:animate-none motion-reduce:opacity-100">
-        <section class="py-6">
-            <p class="font-mono text-sm text-accent mb-2 text-center">// projects / svgynths</p>
-            <h1 class="font-display text-3xl font-bold mb-4 text-center text-ink">SVGynths</h1>
-            <h2 class="text-lg mb-8 text-center text-muted">An SVG experiment with interactive synth icons</h2>
-
-            <div class="max-w-4xl mx-auto space-y-5">
-                <div class="bg-surface rounded-md p-8 border border-line">
-                    <h3 class="font-mono text-lg font-semibold mb-4 text-ink">Description</h3>
-                    <p class="mb-6 text-muted">
-                        SVGynths is an experimental project exploring the capabilities of SVG for creating
-                        interactive, playable synthesizer interfaces directly in the browser.
-                        The project showcases detailed replicas of classic synthesizers that can be played using
-                        your computer keyboard.
-                    </p>
-                    <span class="font-mono text-xs text-muted tracking-wide">javascript &middot; svg &middot; web
-                        audio api</span>
+    <main class="wrap page">
+        <header class="liner-head">
+            <span class="stripes" aria-hidden="true"></span>
+            <div class="liner-head__body">
+                <div class="liner-head__text">
+                    <p class="eyebrow">Side A · Track A4</p>
+                    <h1 class="liner-title">SVGynths</h1>
+                    <p class="liner-sub">An SVG experiment with interactive synth icons.</p>
                 </div>
+            </div>
+            <dl class="meta">
+                <dt>Status</dt>
+                <dd>Experiment</dd>
+                <dt>Built with</dt>
+                <dd>JavaScript, SVG, Web Audio API</dd>
+                <dt>Source</dt>
+                <dd><a href="https://github.com/dpskvn/svgynths" rel="noopener">github.com/dpskvn/svgynths</a></dd>
+            </dl>
+        </header>
 
-                <div class="bg-surface rounded-md p-8 border border-line">
-                    <h3 class="font-mono text-lg font-semibold mb-6 text-ink">Synthesizer Models</h3>
-
-                    <div class="mb-10 text-center">
-                        <h4 class="font-mono text-sm font-medium mb-4 text-muted">Nord Lead 2x</h4>
-                        <div class="bg-paper rounded-md p-6 inline-block border border-line">
-                            <object type="image/svg+xml" data="nordLead.svg" class="mx-auto w-full max-w-md">
-                                Nord Lead 2x
-                            </object>
-                        </div>
-                    </div>
-
-                    <div class="text-center">
-                        <h4 class="font-mono text-sm font-medium mb-4 text-muted">Minimoog</h4>
-                        <div class="bg-paper rounded-md p-6 inline-block border border-line">
-                            <object type="image/svg+xml" data="miniMoog.svg" class="mx-auto w-full max-w-md">
-                                Minimoog
-                            </object>
-                        </div>
-                    </div>
+        <div class="notes">
+            <section class="note">
+                <h2><span class="note__num">01</span>Description</h2>
+                <div class="rich">
+                    <p>SVGynths is an experimental project exploring the capabilities of SVG for creating
+                        interactive, playable synthesizer interfaces directly in the browser. The project showcases
+                        detailed replicas of classic synthesizers that can be played using your computer keyboard.</p>
                 </div>
+            </section>
 
-                <div class="bg-surface rounded-md p-8 border border-line">
-                    <h3 class="font-mono text-lg font-semibold mb-4 text-ink">How To Play</h3>
-                    <ol class="list-decimal list-inside space-y-2 text-muted">
-                        <li>Click on a synth icon to "turn it on"</li>
+            <section class="note">
+                <h2><span class="note__num">02</span>Synthesizer Models</h2>
+                <div class="exhibit">
+                    <figure>
+                        <object type="image/svg+xml" data="nordLead.svg">Nord Lead 2x</object>
+                        <figcaption>Nord Lead 2x</figcaption>
+                    </figure>
+                    <figure>
+                        <object type="image/svg+xml" data="miniMoog.svg">Minimoog</object>
+                        <figcaption>Minimoog</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="note">
+                <h2><span class="note__num">03</span>How To Play</h2>
+                <div class="rich">
+                    <ol>
+                        <li>Click on a synth icon to &ldquo;turn it on&rdquo;</li>
                         <li>Use your computer keyboard to play notes</li>
                         <li>The top two rows of letter keys correspond to different notes</li>
                     </ol>
                 </div>
+            </section>
 
-                <div class="bg-surface rounded-md p-8 border border-line">
-                    <h3 class="font-mono text-lg font-semibold mb-4 text-ink">Technical Details</h3>
-                    <p class="mb-4 text-muted">This project combines several web technologies:</p>
-                    <ul class="list-disc list-inside space-y-2 text-muted">
+            <section class="note">
+                <h2><span class="note__num">04</span>Technical Details</h2>
+                <div class="rich">
+                    <p>This project combines several web technologies:</p>
+                    <ul>
                         <li>SVG for the visual representation of the synthesizers</li>
                         <li>JavaScript for interactivity and keyboard controls</li>
                         <li>Web Audio API for generating the synthesizer sounds</li>
                         <li>Custom event handling for responsive user interactions</li>
                     </ul>
                 </div>
+            </section>
+        </div>
 
-                <div class="text-center mt-10">
-                    <a href="/index.html" class="font-mono text-sm text-accent hover:underline">&larr; back to
-                        projects</a>
-                </div>
-            </div>
-        </section>
+        <nav class="trackbar" aria-label="Tracks">
+            <a class="key" href="/projects/walletcast/">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 6v12l-8-6zM21 6v12l-8-6z" /></svg>A1 WalletCast
+            </a>
+            <a class="key" href="/projects/calgebra/">
+                A5 calgebra<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6v12l8-6zM13 6v12l8-6z" /></svg>
+            </a>
+        </nav>
     </main>
 
-    <footer
-        class="container mx-auto px-4 py-6 mt-0 border-t border-line text-center flex-shrink-0 animate-fade-in-footer opacity-0 motion-reduce:animate-none motion-reduce:opacity-100">
-        <small class="font-mono text-muted">&copy; 2026 Dino Paškvan</small>
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>&copy; 2026 Dino Paškvan</span>
+            <a href="/feed.xml">RSS</a>
+        </div>
     </footer>
     <script src="/assets/site.js" defer></script>
 </body>
