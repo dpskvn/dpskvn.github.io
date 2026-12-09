@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LCXL3 Bridge | Dino Paškvan</title>
+    <meta name="description" content="LCXL3 Bridge plays an Audio Unit plugin on its own and puts its controls on a Novation Launch Control XL 3, for sound design and jamming. A free Mac app." />
+    <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
+    <link rel="canonical" href="https://paskvan.eu/projects/lcxl3-bridge/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="LCXL3 Bridge | Dino Paškvan" />
+    <meta property="og:description" content="LCXL3 Bridge plays an Audio Unit plugin on its own and puts its controls on a Novation Launch Control XL 3, for sound design and jamming. A free Mac app." />
+    <meta property="og:url" content="https://paskvan.eu/projects/lcxl3-bridge/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="LCXL3 Bridge | Dino Paškvan" />
+    <meta name="twitter:description" content="LCXL3 Bridge plays an Audio Unit plugin on its own and puts its controls on a Novation Launch Control XL 3, for sound design and jamming. A free Mac app." />
+    <link rel="alternate" type="application/rss+xml" title="Dino Paškvan's Blog" href="/feed.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600&display=swap"
+        rel="stylesheet" />
+    <script>
+        (function () {
+            var t = localStorage.getItem("theme");
+            if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            if (t === "dark") document.documentElement.classList.add("dark");
+        })();
+    </script>
+    <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/">
+                <img class="brand__mark" src="/assets/logo.svg" alt="" width="44" height="44" />
+                <span>
+                    <span class="brand__name">Dino Paškvan</span>
+                    <span class="brand__role">Systems engineer · Developer</span>
+                </span>
+            </a>
+            <nav class="keys" aria-label="Primary">
+                <a class="key" href="/#work">Work</a>
+                <a class="key" href="/blog/">Writing</a>
+                <a class="key" href="https://github.com/dpskvn" rel="me noopener">GitHub</a>
+                <a class="key" href="https://www.linkedin.com/in/dpaskvan/" rel="me noopener">LinkedIn</a>
+                <button id="theme-toggle" class="key" type="button" aria-label="Toggle dark mode">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 2v8" />
+                        <path d="M18.36 6.64a9 9 0 1 1-12.73 0" />
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap page">
+        <header class="liner-head">
+            <span class="stripes" aria-hidden="true"></span>
+            <div class="liner-head__body">
+                <div class="liner-head__text">
+                    <p class="eyebrow">Side A · Track A6</p>
+                    <h1 class="liner-title">LCXL3 Bridge</h1>
+                    <p class="liner-sub">Real knobs for your plugins, no DAW required.</p>
+                </div>
+                <img class="liner-icon" src="/projects/lcxl3-bridge/icon.png" alt="" width="96" height="96" />
+            </div>
+            <dl class="meta">
+                <dt>Version</dt>
+                <dd>1.0</dd>
+                <dt>Platform</dt>
+                <dd>Mac, macOS 14 or later</dd>
+                <dt>Built with</dt>
+                <dd>Swift, SwiftUI, Core Audio, Core MIDI</dd>
+                <dt>Price</dt>
+                <dd>Free</dd>
+                <dt>License</dt>
+                <dd>MIT</dd>
+                <dt>Source</dt>
+                <dd><a href="https://github.com/dpskvn/LCXL3Bridge" rel="noopener">github.com/dpskvn/LCXL3Bridge</a></dd>
+            </dl>
+        </header>
+
+        <nav class="strip" aria-label="LCXL3 Bridge">
+            <a class="key key--label" href="https://github.com/dpskvn/LCXL3Bridge/releases/latest/download/LCXL3Bridge.dmg">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11" /><path d="M7 10l5 5 5-5" /><path d="M5 20h14" /></svg>Download for Mac
+            </a>
+            <a class="key" href="https://github.com/dpskvn/LCXL3Bridge" rel="noopener">Source on GitHub</a>
+            <a class="key" href="https://github.com/dpskvn/LCXL3Bridge/releases" rel="noopener">Release notes</a>
+        </nav>
+
+        <div class="notes">
+            <section class="note">
+                <h2><span class="note__num">01</span>What it is</h2>
+                <div class="rich">
+                    <p>LCXL3 Bridge turns a Novation Launch Control XL&nbsp;3 into a hardware front panel for a single
+                        Audio Unit plugin. You pick a plugin, say an amp sim or a synth, and the app runs it on its own,
+                        without a DAW in between. The controller&rsquo;s 24 knobs, 8 faders and 16 buttons take over the
+                        plugin&rsquo;s parameters, the lights glow in the color of the page you&rsquo;re on, and the
+                        little screen tells you what you just touched and where it&rsquo;s set.</p>
+                    <p>The controller can already be set up for plugins with its own custom modes, but you have to
+                        build each one by hand, giving every knob a MIDI message and then teaching the plugin which
+                        message is which. On top of that, the controller only holds 15 of them. LCXL3 Bridge skips all
+                        of this by talking to the controller in DAW mode instead. Each plugin gets its own layout, you
+                        can have as many as you like, and they live on your Mac rather than in the controller&rsquo;s
+                        memory.</p>
+                    <p>It does one thing and stays out of the way. There&rsquo;s no recording, no tracks and no
+                        arrangement view, just the plugin, your instrument and a box full of knobs.</p>
+                </div>
+            </section>
+
+            <section class="note">
+                <h2><span class="note__num">02</span>Screenshots</h2>
+                <div class="rich">
+                    <div class="exhibit">
+                        <figure>
+                            <img src="/projects/lcxl3-bridge/archetype-rabea-x.jpg" width="1400" height="1139" loading="lazy"
+                                alt="LCXL3 Bridge with Archetype Rabea X loaded on its cyan Post FX page, with delay and reverb knobs, level faders and effect buttons, and a delay time shown large at the top" />
+                            <figcaption>Archetype Rabea X, delay and reverb</figcaption>
+                        </figure>
+                    </div>
+                    <p>The window mirrors the controller one to one: three rows of knobs, eight faders and two rows of
+                        buttons, in the color of the current page. Whatever you touch shows up big at the top, so you
+                        can read it from across the room with a guitar on.</p>
+                    <div class="exhibit">
+                        <figure>
+                            <img src="/projects/lcxl3-bridge/super-c80.jpg" width="1400" height="1139" loading="lazy"
+                                alt="LCXL3 Bridge with Super C80 loaded on its green Layer II page, with a filter cutoff value shown large at the top" />
+                            <figcaption>Super C80, second layer</figcaption>
+                        </figure>
+                    </div>
+                    <div class="exhibit">
+                        <figure>
+                            <img src="/projects/lcxl3-bridge/super-909.jpg" width="1400" height="1139" loading="lazy"
+                                alt="LCXL3 Bridge with Super 909 loaded on its orange Drums page, with tuning and decay knobs, volume faders and mute and solo buttons" />
+                            <figcaption>Super 909, one drum per column</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <section class="note">
+                <h2><span class="note__num">03</span>Who it&rsquo;s for</h2>
+                <div class="rich">
+                    <p>It&rsquo;s made for sound design and jamming. I noticed that whenever I had to click around a
+                        plugin with a mouse, I mostly ended up scrolling through presets instead of making my own
+                        sounds. With real knobs under my fingers, I actually start turning things. LCXL3 Bridge gives
+                        you that kind of hands-on control over the plugins you already own.</p>
+                    <p>If you play guitar or bass through amp sims, plug into your audio interface, open the app, and
+                        the plugin is right there with your hands still on the instrument: gain and tone on the knobs,
+                        pedals and effects switched on and off with the buttons, and input, mix and output levels on
+                        the faders. It works just as well for software synths and drum machines. Connect any MIDI
+                        keyboard and play while you shape the sound on the controller.</p>
+                    <p>I know it&rsquo;s a niche app. You need this particular controller and plugins you already own.
+                        But if that describes you, I hope it saves you a lot of clicking.</p>
+                </div>
+            </section>
+
+            <section class="note">
+                <h2><span class="note__num">04</span>How it works</h2>
+                <div class="rich">
+                    <p>Every plugin gets a profile, a small JSON file that says which parameter sits on which control,
+                        split into pages you flip through with the page buttons. The app comes with profiles for Neural
+                        DSP&rsquo;s Archetype Petrucci, Archetype Rabea X and Darkglass Ultimate, and for Super 909,
+                        Super C80, King of FM&nbsp;2 and Synth One J6. Any other plugin gets a layout worked out from
+                        its parameters automatically, which is a decent start. You can write your own, import one
+                        someone else made, or export yours to share.</p>
+                    <p>The faders on the Launch Control aren&rsquo;t motorized, so switching pages could make a value
+                        jump the moment you touch a fader. To avoid that, a fader only takes over once you move it past
+                        the current setting, and the screen tells you which way to go. The track buttons step through
+                        presets, and with Shift held they step through your plugins. When you find a sound you like,
+                        save it as a standard .aupreset, which Logic and other hosts open too.</p>
+                </div>
+            </section>
+
+            <section class="note">
+                <h2><span class="note__num">05</span>Let an AI write the profile</h2>
+                <div class="rich">
+                    <p>Laying out a plugin with a few hundred parameters by hand gets tedious, so the app can hand
+                        that job to an AI agent. Turn on <em>Allow AI Agents</em> in the Profile menu and the app runs
+                        a small MCP server that only programs on your own Mac can reach. An agent such as Claude Code
+                        can then read the plugin&rsquo;s parameters, draft a layout, check it against the real plugin
+                        and save it, and you can try it on the controller right away. For Claude Code, setting it up
+                        takes one command:</p>
+                    <pre><code>claude mcp add --transport http lcxl3-bridge http://127.0.0.1:47731/mcp</code></pre>
+                    <p>After that, asking for something like &ldquo;write an LCXL3 Bridge profile for Tape
+                        Delay&rdquo; is enough. Agent access stays off until you turn it on, and it can&rsquo;t touch
+                        anything except your profiles.</p>
+                </div>
+            </section>
+
+            <section class="note">
+                <h2><span class="note__num">06</span>Requirements</h2>
+                <div class="rich">
+                    <p>You&rsquo;ll need a Mac running macOS 14 Sonoma or later (Apple silicon and Intel both work),
+                        a Launch Control XL&nbsp;3 connected over USB, and the Audio Unit plugins you want to play. For
+                        guitar or bass you&rsquo;ll also want an audio interface. The first time you load an effect,
+                        macOS asks for microphone access, because that&rsquo;s how your instrument&rsquo;s signal gets
+                        into the app.</p>
+                    <p>LCXL3 Bridge is free and open source under the MIT license, and the code is
+                        <a href="https://github.com/dpskvn/LCXL3Bridge" rel="noopener">on GitHub</a>. The download is a
+                        disk image: open it and drag the app to Applications. It&rsquo;s signed and notarized by Apple, so
+                        it opens like any other app.</p>
+                </div>
+            </section>
+
+            <section class="note">
+                <h2><span class="note__num">07</span>Disclaimer</h2>
+                <div class="rich">
+                    <p>This is an independent project, not affiliated with or endorsed by Novation, Neural DSP or any
+                        of the plugin makers mentioned here. Their names are only used to say what the app works
+                        with.</p>
+                </div>
+            </section>
+        </div>
+
+        <nav class="trackbar" aria-label="Tracks">
+            <a class="key" href="/projects/calgebra/">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 6v12l-8-6zM21 6v12l-8-6z" /></svg>A5 calgebra
+            </a>
+            <a class="key" href="/#work">
+                Side A<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6v12l8-6zM13 6v12l8-6z" /></svg>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>&copy; 2026 Dino Paškvan</span>
+            <a href="/feed.xml">RSS</a>
+        </div>
+    </footer>
+    <script src="/assets/site.js" defer></script>
+</body>
+
+</html>

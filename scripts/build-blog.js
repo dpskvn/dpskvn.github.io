@@ -20,6 +20,7 @@ const STATIC_PAGES = [
   "/projects/walletcast/privacy/",
   "/projects/calgebra/",
   "/projects/svgynths/",
+  "/projects/lcxl3-bridge/",
 ];
 
 const formatDate = (date) =>
