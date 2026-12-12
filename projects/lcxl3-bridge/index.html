@@ -5,16 +5,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>LCXL3 Bridge | Dino Paškvan</title>
-    <meta name="description" content="LCXL3 Bridge plays an Audio Unit plugin on its own and puts its controls on a Novation Launch Control XL 3, for sound design and jamming. A free Mac app." />
+    <meta name="description" content="LCXL3 Bridge plays an Audio Unit plugin or VST3 instrument on its own and puts its controls on a Novation Launch Control XL 3, for sound design and jamming. A free Mac app." />
     <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
     <link rel="canonical" href="https://paskvan.eu/projects/lcxl3-bridge/" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="LCXL3 Bridge | Dino Paškvan" />
-    <meta property="og:description" content="LCXL3 Bridge plays an Audio Unit plugin on its own and puts its controls on a Novation Launch Control XL 3, for sound design and jamming. A free Mac app." />
+    <meta property="og:description" content="LCXL3 Bridge plays an Audio Unit plugin or VST3 instrument on its own and puts its controls on a Novation Launch Control XL 3, for sound design and jamming. A free Mac app." />
     <meta property="og:url" content="https://paskvan.eu/projects/lcxl3-bridge/" />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="LCXL3 Bridge | Dino Paškvan" />
-    <meta name="twitter:description" content="LCXL3 Bridge plays an Audio Unit plugin on its own and puts its controls on a Novation Launch Control XL 3, for sound design and jamming. A free Mac app." />
+    <meta name="twitter:description" content="LCXL3 Bridge plays an Audio Unit plugin or VST3 instrument on its own and puts its controls on a Novation Launch Control XL 3, for sound design and jamming. A free Mac app." />
     <link rel="alternate" type="application/rss+xml" title="Dino Paškvan's Blog" href="/feed.xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -70,9 +70,11 @@
             </div>
             <dl class="meta">
                 <dt>Version</dt>
-                <dd>1.0</dd>
+                <dd>1.1</dd>
                 <dt>Platform</dt>
                 <dd>Mac, macOS 14 or later</dd>
+                <dt>Plugins</dt>
+                <dd>Audio Units, VST3 instruments</dd>
                 <dt>Built with</dt>
                 <dd>Swift, SwiftUI, Core Audio, Core MIDI</dd>
                 <dt>Price</dt>
@@ -98,7 +100,7 @@
                 <h2><span class="note__num">01</span>What it is</h2>
                 <div class="rich">
                     <p>LCXL3 Bridge turns a Novation Launch Control XL&nbsp;3 into a hardware front panel for a single
-                        Audio Unit plugin. You pick a plugin, say an amp sim or a synth, and the app runs it on its own,
+                        plugin, either an Audio Unit or a VST3 instrument. You pick a plugin, say an amp sim or a synth, and the app runs it on its own,
                         without a DAW in between. The controller&rsquo;s 24 knobs, 8 faders and 16 buttons take over the
                         plugin&rsquo;s parameters, the lights glow in the color of the page you&rsquo;re on, and the
                         little screen tells you what you just touched and where it&rsquo;s set.</p>
@@ -166,7 +168,8 @@
                         the plugin is right there with your hands still on the instrument: gain and tone on the knobs,
                         pedals and effects switched on and off with the buttons, and input, mix and output levels on
                         the faders. It works just as well for software synths and drum machines. Connect any MIDI
-                        keyboard and play while you shape the sound on the controller.</p>
+                        keyboard and play while you shape the sound on the controller. If you have several connected,
+                        Settings lets you choose which ones play.</p>
                     <p>I know it&rsquo;s a niche app. You need this particular controller and plugins you already own.
                         But if that describes you, I hope it saves you a lot of clicking.</p>
                 </div>
@@ -185,7 +188,12 @@
                         jump the moment you touch a fader. To avoid that, a fader only takes over once you move it past
                         the current setting, and the screen tells you which way to go. The track buttons step through
                         presets, and with Shift held they step through your plugins. When you find a sound you like,
-                        save it as a standard .aupreset, which Logic and other hosts open too.</p>
+                        save it as a standard .aupreset, which Logic and other hosts open too, or as a .vstpreset
+                        if it comes from a VST3.</p>
+                    <p>VST3 instruments work the same way as Audio Units, with their own window, presets and pages on
+                        the controller. If you have the same instrument in both formats, the app lists just the Audio
+                        Unit, unless you ask it to show both. VST3 effects aren&rsquo;t supported, so amp sims and
+                        other effects need to be Audio Units.</p>
                 </div>
             </section>
 
@@ -209,7 +217,8 @@
                 <h2><span class="note__num">07</span>Requirements</h2>
                 <div class="rich">
                     <p>You&rsquo;ll need a Mac running macOS 14 Sonoma or later (Apple silicon and Intel both work),
-                        a Launch Control XL&nbsp;3 connected over USB, and the Audio Unit plugins you want to play. For
+                        a Launch Control XL&nbsp;3 connected over USB, and the plugins you want to play: Audio Units
+                        or VST3 instruments. For
                         guitar or bass you&rsquo;ll also want an audio interface. The first time you load an effect,
                         macOS asks for microphone access, because that&rsquo;s how your instrument&rsquo;s signal gets
                         into the app.</p>
@@ -225,7 +234,7 @@
                 <div class="rich">
                     <p>This is an independent project, not affiliated with or endorsed by Novation, Neural DSP or any
                         of the plugin makers mentioned here. Their names are only used to say what the app works
-                        with.</p>
+                        with. VST is a trademark of Steinberg Media Technologies GmbH.</p>
                 </div>
             </section>
         </div>
