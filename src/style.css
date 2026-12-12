@@ -754,6 +754,15 @@ a.track:hover .track__name {
   height: auto;
 }
 
+.video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: var(--well);
+  border: 0;
+}
+
 .rich hr {
   border: 0;
   border-top: 1px solid var(--line);
