@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pathogen | Dino Paškvan</title>
+    <meta name="description" content="Pathogen is a free virtual analog synth inspired by the Access Virus A. It runs as an Audio Unit, VST3 or standalone app on Mac and Windows, and as a module on the Ableton Move." />
+    <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
+    <link rel="canonical" href="https://paskvan.eu/projects/pathogen/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Pathogen | Dino Paškvan" />
+    <meta property="og:description" content="Pathogen is a free virtual analog synth inspired by the Access Virus A. It runs as an Audio Unit, VST3 or standalone app on Mac and Windows, and as a module on the Ableton Move." />
+    <meta property="og:url" content="https://paskvan.eu/projects/pathogen/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Pathogen | Dino Paškvan" />
+    <meta name="twitter:description" content="Pathogen is a free virtual analog synth inspired by the Access Virus A. It runs as an Audio Unit, VST3 or standalone app on Mac and Windows, and as a module on the Ableton Move." />
+    <link rel="alternate" type="application/rss+xml" title="Dino Paškvan's Blog" href="/feed.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600&display=swap"
+        rel="stylesheet" />
+    <script>
+        (function () {
+            var t = localStorage.getItem("theme");
+            if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            if (t === "dark") document.documentElement.classList.add("dark");
+        })();
+    </script>
+    <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/">
+                <img class="brand__mark" src="/assets/logo.svg" alt="" width="44" height="44" />
+                <span>
+                    <span class="brand__name">Dino Paškvan</span>
+                    <span class="brand__role">Systems engineer · Developer</span>
+                </span>
+            </a>
+            <nav class="keys" aria-label="Primary">
+                <a class="key" href="/#work">Work</a>
+                <a class="key" href="/blog/">Writing</a>
+                <a class="key" href="https://github.com/dpskvn" rel="me noopener">GitHub</a>
+                <a class="key" href="https://www.linkedin.com/in/dpaskvan/" rel="me noopener">LinkedIn</a>
+                <button id="theme-toggle" class="key" type="button" aria-label="Toggle dark mode">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 2v8" />
+                        <path d="M18.36 6.64a9 9 0 1 1-12.73 0" />
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap page">
+        <header class="liner-head">
+            <span class="stripes" aria-hidden="true"></span>
+            <div class="liner-head__body">
+                <div class="liner-head__text">
+                    <p class="eyebrow">Side A · Track A6</p>
+                    <h1 class="liner-title">Pathogen</h1>
+                    <p class="liner-sub">A virtual analog synth for your DAW and the Ableton Move.</p>
+                </div>
+            </div>
+            <dl class="meta">
+                <dt>Version</dt>
+                <dd>0.6</dd>
+                <dt>Platform</dt>
+                <dd>Mac (macOS 11 or later), Windows 10 or later, Ableton Move</dd>
+                <dt>Formats</dt>
+                <dd>Audio Unit, VST3, standalone app, Schwung module</dd>
+                <dt>Built with</dt>
+                <dd>C++, JUCE</dd>
+                <dt>Price</dt>
+                <dd>Free</dd>
+                <dt>License</dt>
+                <dd>MIT, plugin AGPLv3</dd>
+                <dt>Source</dt>
+                <dd><a href="https://github.com/dpskvn/pathogen" rel="noopener">github.com/dpskvn/pathogen</a></dd>
+            </dl>
+        </header>
+
+        <nav class="strip" aria-label="Pathogen">
+            <a class="key key--label" href="https://github.com/dpskvn/pathogen/releases/latest">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11" /><path d="M7 10l5 5 5-5" /><path d="M5 20h14" /></svg>Download
+            </a>
+            <a class="key" href="https://github.com/dpskvn/pathogen" rel="noopener">Source on GitHub</a>
+            <a class="key" href="https://github.com/dpskvn/pathogen/releases" rel="noopener">Release notes</a>
+        </nav>
+
+        <div class="notes">
+            <section class="note">
+                <h2><span class="note__num">01</span>What it is</h2>
+                <div class="rich">
+                    <p>Pathogen is a polyphonic virtual analog synth. On a Mac or a Windows PC it&rsquo;s an Audio Unit
+                        or VST3 plugin (or a standalone app if you just want to play it), and on the Ableton Move it
+                        runs as a module through Schwung. It&rsquo;s the same engine everywhere, so a patch you make on
+                        the Move sounds the same in your DAW.</p>
+                    <p>It&rsquo;s inspired by the Access Virus A, the German synth that was all over late-90s trance
+                        and techno. I wanted that kind of synth to play with: oscillators that morph from one wave to
+                        the next, a fat unison, a filter you keep reaching for, and a mod matrix that makes it easy to
+                        get carried away. It isn&rsquo;t an emulation and doesn&rsquo;t try to be one. If you want a
+                        real Virus on the Move, Osirus does that. Pathogen takes the attitude and goes its own way.</p>
+                </div>
+            </section>
+
+            <section class="note">
+                <h2><span class="note__num">02</span>Screenshot</h2>
+                <div class="rich">
+                    <div class="exhibit">
+                        <figure>
+                            <img src="/projects/pathogen/pathogen.jpg" width="1600" height="960" loading="lazy"
+                                alt="The Pathogen plugin window: a cream lab-notebook panel with oscillator, filter and envelope displays, rows of knobs, an Infection panel with a petri dish and a Mutate button, and an arpeggiator and effects along the bottom" />
+                            <figcaption>The whole synth on one panel</figcaption>
+                        </figure>
+                    </div>
+                    <p>Everything sits on one panel, no tabs and no hidden pages. The look is a lab notebook, which
+                        fits a synth with a name like this. The oscillator, filter and envelope displays follow the
+                        knobs as you turn them, and the little scope in the corner shows what&rsquo;s coming out, with
+                        a count of the voices that are playing.</p>
+                </div>
+            </section>
+
+            <section class="note">
+                <h2><span class="note__num">03</span>Infect and Mutate</h2>
+                <div class="rich">
+                    <p>These two are where the name comes from, and they&rsquo;re the reason I keep opening it.</p>
+                    <p><em>Infect</em> lets one of the 21 factory presets, the strain, leak into whatever you&rsquo;re
+                        playing. Turn the knob up and your sound drifts toward the strain; turn it back down and
+                        you&rsquo;re exactly where you started, because your own settings never actually change. Rings
+                        around the knobs show where they really are at the moment. Infecting a plain saw lead with a
+                        bell or a pad and sweeping between the two gets you sounds you wouldn&rsquo;t have dialled in
+                        on purpose.</p>
+                    <p><em>Mutate</em> is the button for when you&rsquo;re stuck. It nudges the patch at random, as far
+                        as the Mutation Depth knob allows, and the controls it touched flash so you can see what
+                        happened. It leaves the volume, voice mode, arpeggiator and effects alone, and it won&rsquo;t
+                        leave you with silence. Press it a few times and keep whatever sounds good.</p>
+                </div>
+            </section>
+
+            <section class="note">
+                <h2><span class="note__num">04</span>On the Move</h2>
+                <div class="rich">
+                    <p>The Move version was the hard part. Its processor doesn&rsquo;t leave much room, so the engine
+                        is careful about where it spends time: envelopes, LFOs and the mod matrix update every 16
+                        samples rather than every sample, and only the oscillators, filters and effects run at full
+                        rate. That leaves it room for 12 voices with everything switched on.</p>
+                    <p>The controls are laid out over pages on the Move&rsquo;s knobs, with a short help screen on the
+                        device. The arpeggiator and the LFOs lock to the Move&rsquo;s sequencer, so they stay in time
+                        with your clips. If you&rsquo;d rather edit with a mouse, Schwung&rsquo;s remote UI at
+                        <code>move.local:7700/remote-ui</code> shows the same panel as the plugin, rearranged to fit a
+                        phone.</p>
+                    <p>To install it, open Schwung Manager, choose <em>Install Custom Module</em> and paste
+                        <code>https://github.com/dpskvn/pathogen</code>. You&rsquo;ll need Schwung 0.11.5 or
+                        later.</p>
+                </div>
+            </section>
+
+            <section class="note">
+                <h2><span class="note__num">05</span>What&rsquo;s inside</h2>
+                <div class="rich">
+                    <p>Each voice has two oscillators whose shape knob sweeps through sine, triangle, saw and pulse,
+                        plus pulse width, hard sync and FM from the first oscillator to the second. Under those
+                        there&rsquo;s a sub oscillator and noise, and a saturation stage to rough things up.</p>
+                    <p>There are two filters. The first is a 24 or 12&nbsp;dB lowpass, bandpass or highpass; the second
+                        follows it at an offset and can run in series, in parallel, or split so each oscillator gets its
+                        own filter. Two LFOs can run free, restart with each note, or lock to the beat, and a
+                        three-slot mod matrix lets the envelopes, LFOs, velocity, mod wheel and aftertouch reach most
+                        of the panel.</p>
+                    <p>On top of that you get up to four unison voices per note with detune and stereo spread, glide,
+                        an arpeggiator with swing that follows your DAW&rsquo;s transport, and a chorus and a ping-pong
+                        delay to finish the sound.</p>
+                </div>
+            </section>
+
+            <section class="note">
+                <h2><span class="note__num">06</span>Download and install</h2>
+                <div class="rich">
+                    <p>The <a href="https://github.com/dpskvn/pathogen/releases/latest" rel="noopener">latest
+                        release</a> has an installer for each platform. On a Mac, the installer lets you pick the Audio
+                        Unit, the VST3 and the standalone app; it runs on Apple silicon and Intel with macOS 11 or
+                        later, and it&rsquo;s signed and notarized by Apple, so it opens without complaints. On
+                        Windows (10 or later, 64-bit) you get the VST3 and the standalone app. The Windows installer
+                        isn&rsquo;t signed yet, so SmartScreen will warn you the first time: click <em>More info</em>,
+                        then <em>Run anyway</em>.</p>
+                    <p>Pathogen is free and open source. The synth engine and the Move module are under the MIT
+                        license; the plugin is under the AGPLv3, because it&rsquo;s built with JUCE. The code is
+                        <a href="https://github.com/dpskvn/pathogen" rel="noopener">on GitHub</a>.</p>
+                </div>
+            </section>
+
+            <section class="note">
+                <h2><span class="note__num">07</span>Disclaimer</h2>
+                <div class="rich">
+                    <p>This is an independent project, not affiliated with or endorsed by Access Music or Ableton.
+                        Their names are only used to say what inspired Pathogen and what it runs on. Virus is a
+                        trademark of Access Music Electronics GmbH, Ableton and Move are trademarks of Ableton AG, and
+                        VST is a trademark of Steinberg Media Technologies GmbH.</p>
+                </div>
+            </section>
+        </div>
+
+        <nav class="trackbar" aria-label="Tracks">
+            <a class="key" href="/projects/lcxl3-bridge/">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 6v12l-8-6zM21 6v12l-8-6z" /></svg>A5 LCXL3 Bridge
+            </a>
+            <a class="key" href="/#work">
+                Side A<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6v12l8-6zM13 6v12l8-6z" /></svg>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>&copy; 2026 Dino Paškvan</span>
+            <a href="/feed.xml">RSS</a>
+        </div>
+    </footer>
+    <script src="/assets/site.js" defer></script>
+</body>
+
+</html>
