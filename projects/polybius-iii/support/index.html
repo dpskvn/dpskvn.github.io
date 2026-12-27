@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Polybius III Support | Dino Paškvan</title>
+    <meta name="description" content="Help with Polybius III for iPhone: hints, flashing, sound and endings." />
+    <link rel="icon" type="image/png" href="/projects/polybius-iii/icon.png" />
+    <link rel="apple-touch-icon" href="/projects/polybius-iii/icon.png" />
+    <link rel="canonical" href="https://paskvan.eu/projects/polybius-iii/support/" />
+    <meta name="theme-color" content="#110F24" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Polybius III Support" />
+    <meta property="og:description" content="Help with Polybius III for iPhone: hints, flashing, sound and endings." />
+    <meta property="og:url" content="https://paskvan.eu/projects/polybius-iii/support/" />
+    <meta property="og:image" content="https://paskvan.eu/projects/polybius-iii/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Polybius III Support" />
+    <meta name="twitter:description" content="Help with Polybius III for iPhone: hints, flashing, sound and endings." />
+    <meta name="twitter:image" content="https://paskvan.eu/projects/polybius-iii/og.jpg" />
+    <link rel="alternate" type="application/rss+xml" title="Dino Paškvan's Blog" href="/feed.xml" />
+    <link rel="preload" href="/projects/polybius-iii/fonts/Jersey10-Regular.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="/projects/polybius-iii/fonts/VT323-Regular.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="/projects/polybius-iii/lumen.css" />
+</head>
+
+<body>
+    <header class="status">
+        <div class="wrap">
+            <a class="status__carrier" href="/" aria-label="Dino Paškvan, home">
+                <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                <span>Dino Paškvan</span>
+            </a>
+            <span class="status__clock" data-clock aria-hidden="true"></span>
+            <nav aria-label="Polybius III">
+                <a href="/projects/polybius-iii/">Game</a>
+                <a href="/projects/polybius-iii/support/" aria-current="page">Support</a>
+                <a href="/projects/polybius-iii/privacy/">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <header class="doc-head">
+            <h1>Support</h1>
+            <p>Help with Polybius III for iPhone.</p>
+        </header>
+        <article class="doc">
+            <p>Something not working, or stuck in a way the answers below don&rsquo;t cover? Email
+                <a href="mailto:dpaskvan@me.com?subject=Polybius%20III%20support">dpaskvan@me.com</a>. It helps to include your iPhone model, its iOS version, and roughly where you are in the story.</p>
+            <h2>I&rsquo;m stuck on a puzzle</h2>
+            <p>Open Notes on the phone. Mara kept notes on what she was working on, and the longer you spend on a puzzle, the more of her working appears there: a new line after a few minutes, then another, and the last one all but gives the answer. There&rsquo;s no hint button outside the phone.</p>
+            <h2>Where do I look next?</h2>
+            <p>Look at the card under the apps on the phone&rsquo;s home screen. It shows the question the phone is waiting on, and which apps have something new.</p>
+            <h2>Something on the screen is glitching</h2>
+            <p>That&rsquo;s the story. The phone is coming apart as you play. If the flicker or flashing bothers you, open the phone&rsquo;s Settings app and turn on Reduce flashing: every flicker becomes a slow fade, and nothing in the story is lost. If Reduce Motion is on for your iPhone, flashing is already reduced.</p>
+            <h2>Do I need sound?</h2>
+            <p>It&rsquo;s much better with sound, and a few puzzles are about listening. Every recording also has a transcript, so you can play without it.</p>
+            <h2>A puzzle wants me to turn the phone over</h2>
+            <p>Hold it upside down. If you can&rsquo;t, wait a couple of minutes and a button to rotate the view appears in Mara&rsquo;s note for that puzzle.</p>
+            <h2>Can the game call or email anyone?</h2>
+            <p>No. Every phone number, email address and website in it is fictional, and the game has no internet connection.</p>
+            <h2>I finished it. Can I play again?</h2>
+            <p>Yes. There are four endings, depending on who you write to last, and an ending can start the story over. The phone remembers that you&rsquo;ve been here before. To make it forget, open the phone&rsquo;s Settings app and choose Forget earlier runs, then tap it again to confirm. To lose your progress as well, delete the game and install it again.</p>
+            <h2>I deleted the game and it still remembers me</h2>
+            <p>It keeps a small memory of earlier playthroughs in your iPhone&rsquo;s keychain, on purpose. Settings &rsaquo; Forget earlier runs, in the game, clears it. See the <a href="/projects/polybius-iii/privacy/">privacy policy</a> for exactly what it keeps.</p>
+            <h2>Credits</h2>
+            <p>Written and made by Dino Paškvan. The fonts VT323, Jersey 10 and IBM Plex Mono are used under the <a href="/projects/polybius-iii/fonts/VT323-OFL.txt">SIL Open Font License</a>.</p>
+        </article>
+    </main>
+
+    <footer class="found">
+        <div class="wrap">
+            <p>Lumen OS 2.1 &middot; If found, please return</p>
+            <nav aria-label="More">
+                <a href="/projects/polybius-iii/support/">Support</a>
+                <a href="/projects/polybius-iii/privacy/">Privacy</a>
+                <a href="/">paskvan.eu</a>
+                <small>&copy; 2026 Dino Paškvan</small>
+            </nav>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            var clock = document.querySelector("[data-clock]");
+            function time() { var d = new Date(); clock.textContent = String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0"); }
+            time(); setInterval(time, 15000);
+        })();
+    </script>
+</body>
+
+</html>
