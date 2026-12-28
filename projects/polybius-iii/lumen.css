@@ -122,7 +122,15 @@ img, video { display: block; max-width: 100%; }
 }
 .title__word { display: inline-flex; }
 .title__slot { display: inline-block; }
-.title__slot.is-blank { color: var(--rule); text-shadow: none; }
+/* A blank holds its letter, unseen, so the title never reflows as it's spelled. */
+.title__slot.is-blank { position: relative; color: transparent; text-shadow: none; }
+.title__slot.is-blank::after {
+    content: "";
+    position: absolute;
+    left: 0.06em; right: 0.06em; bottom: 0.04em;
+    height: 0.1em;
+    background: var(--rule);
+}
 .code {
     margin: 1.5rem 0 0;
     font: 1.75rem/1.3 var(--chrome);

@@ -93,8 +93,8 @@
                     <figcaption><b>43 15 15 33</b>Some messages can&rsquo;t be heard. Only seen.</figcaption>
                 </figure>
                 <figure>
-                    <img src="/projects/polybius-iii/screens/05.jpg" width="603" height="1311" loading="lazy" alt="The Lantern Board, a web forum from 1999, with threads about Polybius" />
-                    <figcaption><b>12 34 11 42 14</b>A forum from 1999 is still talking about her game.</figcaption>
+                    <img src="/projects/polybius-iii/screens/05.jpg" width="603" height="1311" loading="lazy" alt="An incoming call on the phone: Unknown, no caller ID, with Answer and Decline buttons" />
+                    <figcaption><b>42 24 33 22</b>Her phone still rings. Nobody says who it is.</figcaption>
                 </figure>
                 <figure>
                     <img src="/projects/polybius-iii/screens/06.jpg" width="603" height="1311" loading="lazy" alt="The Games app running POLYBIUS.EXE: saved game KES, level 7" />
@@ -105,8 +105,8 @@
                     <figcaption><b>13 23 11 33 22 15</b>The phone is changing while you hold it.</figcaption>
                 </figure>
                 <figure>
-                    <img src="/projects/polybius-iii/screens/08.jpg" width="603" height="1311" loading="lazy" alt="A dark pixel-art photo of a car park at night under one street lamp" />
-                    <figcaption><b>13 31 34 43 15 42</b>Look closer. Some things were there before you.</figcaption>
+                    <img src="/projects/polybius-iii/screens/08.jpg" width="603" height="1311" loading="lazy" alt="The Maps app: a pixel-art map from Seattle to Portland with Mara's stops marked, and no trip drawn yet" />
+                    <figcaption><b>44 42 24 35 43</b>Her trips are still on the map.</figcaption>
                 </figure>
             </div>
         </section>
@@ -189,7 +189,7 @@
                     var idx = GRID.indexOf(word[i]);
                     var slot = document.createElement("span");
                     slot.className = "title__slot is-blank";
-                    slot.textContent = "_";
+                    slot.textContent = word[i];
                     wordEl.appendChild(slot);
                     var pair = document.createElement("span");
                     pair.textContent = (Math.floor(idx / 5) + 1) + "" + (idx % 5 + 1);
@@ -201,7 +201,6 @@
             });
 
             function show(step) {
-                step.slot.textContent = step.letter;
                 step.slot.classList.remove("is-blank");
                 step.pair.classList.add("is-read");
             }
