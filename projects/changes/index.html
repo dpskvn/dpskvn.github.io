@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Changes | Dino Paškvan</title>
+    <meta name="description" content="A chord performer for Mac and iPad. Pick a chord line, press a key, and it plays the chord, strum, arpeggio or pattern into any instrument. An Audio Unit MIDI effect and a standalone app." />
+    <link rel="icon" type="image/png" href="/projects/changes/icon.png" />
+    <link rel="apple-touch-icon" href="/projects/changes/icon.png" />
+    <link rel="canonical" href="https://paskvan.eu/projects/changes/" />
+    <meta name="theme-color" content="#F1F2EE" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Changes" />
+    <meta property="og:description" content="A chord performer for Mac and iPad that draws every chord you play as a route map." />
+    <meta property="og:url" content="https://paskvan.eu/projects/changes/" />
+    <meta property="og:image" content="https://paskvan.eu/projects/changes/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Changes" />
+    <meta name="twitter:description" content="A chord performer for Mac and iPad that draws every chord you play as a route map." />
+    <meta name="twitter:image" content="https://paskvan.eu/projects/changes/og.jpg" />
+    <link rel="alternate" type="application/rss+xml" title="Dino Paškvan's Blog" href="/feed.xml" />
+    <link rel="preload" href="/projects/changes/fonts/RedHatDisplay.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="/projects/changes/transit.css" />
+</head>
+
+<body>
+    <header class="bar">
+        <div class="wrap">
+            <a class="mark" href="/projects/changes/" aria-label="Changes">
+                <span class="roundel" aria-hidden="true">C</span>
+                <span>Changes</span>
+            </a>
+            <a class="home" href="/">Dino Paškvan</a>
+            <nav aria-label="Changes">
+                <a class="pill" href="/projects/changes/" aria-current="page">App</a>
+                <a class="pill" href="/projects/changes/support/">Support</a>
+                <a class="pill" href="/projects/changes/privacy/">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="wrap hero" aria-labelledby="title">
+            <div class="hero__head">
+                <h1 class="title" id="title"><span class="roundel" aria-hidden="true">C</span>Changes</h1>
+                <div>
+                    <p class="lede">Pick a chord line, press a key, and the whole chord plays. Changes turns your keyboard into chords, strums and arpeggios, then sends them to any instrument on your Mac or iPad.</p>
+                    <div class="actions">
+                        <span class="pill status-pill">Coming soon to the App Store</span>
+                        <a class="button" href="#lines">See how it plays</a>
+                    </div>
+                </div>
+            </div>
+
+            <figure class="map" aria-labelledby="map-caption">
+                <p class="map__hint" aria-hidden="true">Each voice is a line. Each chord is a station.</p>
+                <svg data-map viewBox="0 0 1000 400" role="img" aria-label="A route map of a chord progression: four coloured lines, one per voice, run through a station for each chord. The bass is a dotted purple line along the bottom."></svg>
+                <div class="map__controls">
+                    <button class="round" type="button" data-pause aria-label="Pause the map">
+                        <svg viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1" /><rect x="8.5" y="1" width="3.5" height="12" rx="1" /></svg>
+                    </button>
+                    <button class="round" type="button" data-next aria-label="Next chord">
+                        <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1.5 1.5 9 7l-7.5 5.5z" /><rect x="10" y="1.5" width="2.5" height="11" rx="1" /></svg>
+                    </button>
+                </div>
+            </figure>
+            <p class="map__caption" id="map-caption">The app&rsquo;s route map, playing a progression in B&#9837;. Watch how each voice moves by a step or stays put from chord to chord.</p>
+        </section>
+
+        <section class="wrap stop" id="lines" aria-labelledby="lines-head">
+            <div class="stop__head">
+                <span class="badge" style="--line: var(--red)" aria-hidden="true"></span>
+                <h2 id="lines-head">Pick a line, press a key</h2>
+            </div>
+            <p class="intro">You don&rsquo;t need to know how to play a chord. Hold a chord line, then press any key: only the note name matters, so C anywhere on the keyboard plays a C chord. Add a branch to extend it, and choose how the chord leaves the station.</p>
+            <div class="panels">
+                <div class="panel">
+                    <h3>Chord lines</h3>
+                    <div class="lines" aria-hidden="true">
+                        <span style="--c: var(--purple)">Dim</span>
+                        <span class="on" style="--c: var(--blue)">Min</span>
+                        <span style="--c: var(--red)">Maj</span>
+                        <span style="--c: var(--green)">Sus</span>
+                    </div>
+                    <p><strong>Four chord types,</strong> each on its own coloured line, the way they look in the app. Here, Min is held.</p>
+                </div>
+                <div class="panel">
+                    <h3>Branches</h3>
+                    <div class="branches" aria-hidden="true">
+                        <span>6</span>
+                        <span class="on">m7</span>
+                        <span>M7</span>
+                        <span>9</span>
+                    </div>
+                    <p><strong>Min with m7 on C plays Cm7.</strong> Branches combine freely: Maj and m7 make a dominant 7, and a 6 and 9 on a seventh make a thirteenth.</p>
+                </div>
+                <div class="panel">
+                    <h3>Service pattern</h3>
+                    <ul class="services" aria-hidden="true">
+                        <li style="border-left-color: var(--red)">Hold</li>
+                        <li style="border-left-color: var(--yellow)">Strum</li>
+                        <li style="border-left-color: var(--green)">Loose</li>
+                        <li class="on">Arp <small>Stopping service</small></li>
+                        <li style="border-left-color: var(--blue)">Pattern</li>
+                        <li style="border-left-color: var(--purple)">Sweep</li>
+                    </ul>
+                    <p><strong>Hold the chord, or set it moving.</strong> Strum it, arpeggiate it in 12 orders, play one of 14 rhythm patterns, or sweep it up the octaves, all in time with your host.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="wrap stop" aria-labelledby="interchanges">
+            <div class="stop__head">
+                <span class="badge" style="--line: var(--green)" aria-hidden="true"></span>
+                <h2 id="interchanges">Interchanges</h2>
+            </div>
+            <p class="intro">Where two lines meet, you can change. Hold two chord lines at once and you get a chord neither one plays on its own.</p>
+            <ul class="interchange">
+                <li><i class="dot" style="--c: var(--red)" aria-hidden="true"></i><b>Maj and Min</b><span>Augmented</span></li>
+                <li><i class="dot" style="--c: var(--green)" aria-hidden="true"></i><b>Maj and Sus</b><span>Sus2</span></li>
+                <li><i class="dot" style="--c: var(--blue)" aria-hidden="true"></i><b>Min and Sus</b><span>Quartal, stacked fourths</span></li>
+                <li><i class="dot" style="--c: var(--purple)" aria-hidden="true"></i><b>Dim and Sus</b><span>Sus&#9837;2</span></li>
+                <li><i class="dot" style="--c: var(--blue)" aria-hidden="true"></i><b>Min and Dim</b><span>Half-diminished</span></li>
+                <li><i class="dot" style="--c: var(--red)" aria-hidden="true"></i><b>Maj and Dim</b><span>Major with a flat fifth</span></li>
+            </ul>
+        </section>
+
+        <section class="wrap stop" aria-labelledby="voices">
+            <div class="stop__head">
+                <span class="badge" style="--line: var(--blue)" aria-hidden="true"></span>
+                <h2 id="voices">Every voice has its own line</h2>
+            </div>
+            <div class="split">
+                <div>
+                    <ul class="legend">
+                        <li><i style="--c: var(--blue)"></i>Highest voice</li>
+                        <li><i style="--c: var(--green)"></i>Third voice</li>
+                        <li><i style="--c: var(--yellow)"></i>Second voice</li>
+                        <li><i style="--c: var(--red)"></i>Lowest voice</li>
+                        <li><i class="dots"></i>The bass, on its own MIDI channel</li>
+                    </ul>
+                    <div class="choice" aria-hidden="true">
+                        <span class="on">Close</span><span>Drop 2</span><span>Drop 3</span><span>Spread</span><span>Wide</span>
+                    </div>
+                </div>
+                <div>
+                    <h3>Voice leading you can see</h3>
+                    <p>Changes picks the voicing that moves each note the least, so a progression sounds smooth without any work. <strong>Drag the map up or down to revoice,</strong> one inversion at a time, or turn a knob on your controller. Double-tap to put it back.</p>
+                    <h3>Key Mode</h3>
+                    <p>Choose a key and scale, and every key you press plays the chord that belongs there. Notes outside the key turn into sus chords, so nothing sounds wrong. <strong>Hold a chord line to step outside the key</strong> whenever you want to.</p>
+                    <h3>Bass</h3>
+                    <p>The root plays as a separate bass note on its own channel, with its own voicing and four modes. Send it to a different instrument, or leave it out.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="wrap stop" aria-labelledby="screens">
+            <div class="stop__head">
+                <span class="badge" style="--line: var(--yellow)" aria-hidden="true"></span>
+                <h2 id="screens">On the Mac, the iPad and inside your host</h2>
+            </div>
+            <div class="screens">
+                <figure class="mac">
+                    <div class="shot"><img src="/projects/changes/screens/mac.jpg" width="1600" height="949" alt="Changes on the Mac: the route map shows a progression ending on Cm7, beside chord lines with Min held, branches with m7 held, and the service pattern set to Arp. Twelve keys run along the bottom." /></div>
+                    <figcaption><b>The standalone app on the Mac.</b> Play it from a controller or from the computer keyboard, and send it to any instrument.</figcaption>
+                </figure>
+                <figure class="ipad">
+                    <div class="shot"><img src="/projects/changes/screens/ipad.jpg" width="1600" height="1117" loading="lazy" alt="Changes on an iPad in landscape, with the route map, chord lines, branches, the service pattern grid and the keys." /></div>
+                    <figcaption><b>On the iPad, the screen is the instrument.</b> Press roundels, branches and keys with several fingers at once.</figcaption>
+                </figure>
+                <figure class="plugin">
+                    <div class="shot"><img src="/projects/changes/screens/plugin.jpg" width="1200" height="720" loading="lazy" alt="Changes as a plugin in a small host window: the route map beside the chord lines and branches, with tabs for the service pattern and the key and bass." /></div>
+                    <figcaption><b>As a plugin, it fits the window it&rsquo;s given,</b> from a full Logic window down to a small one in AUM.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="wrap stop" aria-labelledby="details">
+            <div class="stop__head">
+                <span class="badge" style="--line: var(--purple)" aria-hidden="true"></span>
+                <h2 id="details">Timetable</h2>
+            </div>
+            <dl class="facts">
+                <dt>Runs on</dt>
+                <dd>Mac with macOS 15 or later, and iPad with iPadOS 18 or later</dd>
+                <dt>Comes as</dt>
+                <dd>An Audio Unit MIDI effect for Logic Pro, AUM and other hosts that load them, and a standalone app with a virtual MIDI port for everything else, including Ableton Live</dd>
+                <dt>Makes</dt>
+                <dd>MIDI only. Changes has no sounds of its own: it plays whatever instrument you put after it.</dd>
+                <dt>Sends</dt>
+                <dd>Performance, bass and chord streams on their own MIDI channels. It follows the host&rsquo;s tempo, or incoming MIDI clock.</dd>
+                <dt>Controllers</dt>
+                <dd>Any MIDI keyboard. Pads, knobs and faders can be mapped, and knobs and faders learned; the defaults suit an Arturia MiniLab 3.</dd>
+                <dt>Status</dt>
+                <dd>Coming soon to the App Store</dd>
+                <dt>Privacy</dt>
+                <dd>No accounts, ads, analytics or internet connection. Nothing you play leaves your device. <a href="/projects/changes/privacy/">Privacy policy</a></dd>
+            </dl>
+        </section>
+    </main>
+
+    <footer class="foot">
+        <div class="wrap">
+            <p><span class="lines-sign" aria-hidden="true"><i style="--c: var(--red)"></i><i style="--c: var(--yellow)"></i><i style="--c: var(--green)"></i><i style="--c: var(--blue)"></i><i style="--c: var(--purple)"></i></span>Change here for all lines</p>
+            <nav aria-label="More">
+                <a href="/projects/changes/support/">Support</a>
+                <a href="/projects/changes/privacy/">Privacy</a>
+                <a href="/">paskvan.eu</a>
+                <small>&copy; 2026 Dino Paškvan</small>
+            </nav>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            // A progression in B flat, voiced the way the app leads voices: each line moves as little as it can.
+            var CHORDS = [
+                { name: ["Cm", "7"], notes: [58, 60, 63, 67], bass: 36 },
+                { name: ["F", "7"], notes: [57, 60, 63, 65], bass: 41 },
+                { name: ["B\u266D", "M7"], notes: [57, 58, 62, 65], bass: 34 },
+                { name: ["E\u266D", "M7"], notes: [55, 58, 62, 63], bass: 39 },
+                { name: ["Am", "7\u266D5"], notes: [55, 57, 60, 63], bass: 33 },
+                { name: ["D", "7"], notes: [54, 57, 60, 62], bass: 38 },
+                { name: ["Gm", "7"], notes: [53, 55, 58, 62], bass: 31 },
+                { name: ["G", "7"], notes: [53, 55, 59, 62], bass: 31 }
+            ];
+            var COLOURS = ["#E2231A", "#F7B500", "#00965E", "#0072CE"];
+            var PCS = ["C", "D\u266D", "D", "E\u266D", "E", "F", "F\u266F", "G", "A\u266D", "A", "B\u266D", "B"];
+            var NS = "http://www.w3.org/2000/svg";
+            var GAP = 200, HERE = 830, BASS_Y = 352, SHOWN = 5;
+
+            var svg = document.querySelector("[data-map]");
+            var pauseBtn = document.querySelector("[data-pause]");
+            var nextBtn = document.querySelector("[data-next]");
+            var still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+            var at = 0, playing = !still, busy = false, timer = null;
+
+            function y(note) { return 300 - (note - 52) * 11; }
+            function noteName(n) { return PCS[n % 12] + (Math.floor(n / 12) - 1); }
+            function chord(i) { return CHORDS[((i % CHORDS.length) + CHORDS.length) % CHORDS.length]; }
+            function el(tag, attrs, text) {
+                var e = document.createElementNS(NS, tag);
+                for (var k in attrs) e.setAttribute(k, attrs[k]);
+                if (text != null) e.textContent = text;
+                return e;
+            }
+            function label(c) { return c.name[0] + c.name[1]; }
+
+            // Lines run flat through a station, then cut across at 45 degrees halfway to the next.
+            function linePath(xs, ys) {
+                var d = "M" + (xs[0] - GAP) + " " + ys[0];
+                for (var k = 0; k < xs.length; k++) {
+                    if (k > 0) {
+                        var dy = ys[k] - ys[k - 1], mid = (xs[k - 1] + xs[k]) / 2, run = Math.min(Math.abs(dy), GAP - 60) / 2;
+                        d += " L" + (mid - run) + " " + ys[k - 1] + " L" + (mid + run) + " " + ys[k];
+                    }
+                    d += " L" + xs[k] + " " + ys[k];
+                }
+                return d;
+            }
+
+            // Draws the last few stations up to chord (at + extra), which sits at "You are here".
+            function draw(extra) {
+                svg.textContent = "";
+                var first = at - SHOWN, last = at + extra, xs = [], list = [];
+                for (var i = first; i <= last; i++) { list.push(chord(i)); xs.push(HERE - (last - i) * GAP); }
+                var track = el("g", { "class": "route-track" });
+
+                for (var v = 0; v < 4; v++) {
+                    track.appendChild(el("path", { "class": "route-line", stroke: COLOURS[v], d: linePath(xs, list.map(function (c) { return y(c.notes[v]); })) }));
+                }
+                track.appendChild(el("line", { "class": "route-bass", x1: xs[0] - GAP, x2: xs[xs.length - 1] + GAP, y1: BASS_Y, y2: BASS_Y }));
+
+                list.forEach(function (c, k) {
+                    var x = xs[k], top = y(c.notes[3]) - 18, bottom = y(c.notes[0]) + 18, current = k === list.length - 1;
+                    track.appendChild(el("rect", { "class": "route-stop", x: x - (current ? 16 : 13), y: top, width: current ? 32 : 26, height: bottom - top, rx: 16, "stroke-width": current ? 6 : 4 }));
+                    if (!current) track.appendChild(el("text", { "class": "route-name", x: x, y: top - 14 }, label(c)));
+                    track.appendChild(el("circle", { cx: x, cy: BASS_Y, r: current ? 9 : 6, fill: "#6B3FA0" }));
+                    track.appendChild(el("text", { "class": "route-bassnote", x: x, y: BASS_Y + 26, "font-weight": current ? 800 : 600 }, (current ? "bass " : "") + noteName(c.bass)));
+                    if (current) {
+                        c.notes.forEach(function (n) { track.appendChild(el("text", { "class": "route-note", x: x + 28, y: y(n) + 5 }, noteName(n))); });
+                    }
+                });
+                svg.appendChild(track);
+
+                var c = chord(at + extra);
+                var big = el("text", { "class": "route-big", x: 975, y: 96 });
+                big.appendChild(document.createTextNode(c.name[0]));
+                var sup = el("tspan", { dy: -28, "font-size": 30 }, c.name[1]);
+                big.appendChild(sup);
+                svg.appendChild(big);
+                svg.appendChild(el("text", { "class": "route-here", x: 975, y: 124 }, "You are here"));
+                return track;
+            }
+
+            function next() {
+                if (busy) return;
+                if (still) { at++; draw(0); return; }
+                busy = true;
+                var track = draw(1);
+                // start one station to the right, then slide in
+                track.style.transition = "none";
+                track.style.transform = "translateX(" + GAP + "px)";
+                track.getBoundingClientRect();
+                track.style.transition = "";
+                track.style.transform = "translateX(0)";
+                setTimeout(function () { at++; draw(0); busy = false; }, 800);
+            }
+
+            function schedule() {
+                clearTimeout(timer);
+                if (playing) timer = setTimeout(function () { if (!document.hidden) next(); schedule(); }, 2600);
+            }
+            function setPlaying(p) {
+                playing = p;
+                pauseBtn.setAttribute("aria-label", p ? "Pause the map" : "Play the map");
+                pauseBtn.innerHTML = p
+                    ? '<svg viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1" /><rect x="8.5" y="1" width="3.5" height="12" rx="1" /></svg>'
+                    : '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5 11 7l-8 5.5z" /></svg>';
+                schedule();
+            }
+
+            // narrow screens show the last three stations, at a size you can read
+            var narrow = matchMedia("(max-width: 700px)");
+            function frame() { svg.setAttribute("viewBox", narrow.matches ? "400 0 600 400" : "0 0 1000 400"); }
+            frame();
+            narrow.addEventListener("change", frame);
+
+            pauseBtn.addEventListener("click", function () { setPlaying(!playing); });
+            nextBtn.addEventListener("click", function () { next(); schedule(); });
+            draw(0);
+            setPlaying(playing);
+        })();
+    </script>
+</body>
+
+</html>

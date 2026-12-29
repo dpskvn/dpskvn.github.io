@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Changes Support | Dino Paškvan</title>
+    <meta name="description" content="Help with Changes for Mac and iPad: getting sound, loading the plugin, controllers, the bass channel and keyboard shortcuts." />
+    <link rel="icon" type="image/png" href="/projects/changes/icon.png" />
+    <link rel="apple-touch-icon" href="/projects/changes/icon.png" />
+    <link rel="canonical" href="https://paskvan.eu/projects/changes/support/" />
+    <meta name="theme-color" content="#F1F2EE" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Changes Support" />
+    <meta property="og:description" content="Help with Changes for Mac and iPad: getting sound, loading the plugin, controllers, the bass channel and keyboard shortcuts." />
+    <meta property="og:url" content="https://paskvan.eu/projects/changes/support/" />
+    <meta property="og:image" content="https://paskvan.eu/projects/changes/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Changes Support" />
+    <meta name="twitter:description" content="Help with Changes for Mac and iPad: getting sound, loading the plugin, controllers, the bass channel and keyboard shortcuts." />
+    <meta name="twitter:image" content="https://paskvan.eu/projects/changes/og.jpg" />
+    <link rel="alternate" type="application/rss+xml" title="Dino Paškvan's Blog" href="/feed.xml" />
+    <link rel="preload" href="/projects/changes/fonts/RedHatDisplay.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="/projects/changes/transit.css" />
+</head>
+
+<body>
+    <header class="bar">
+        <div class="wrap">
+            <a class="mark" href="/projects/changes/" aria-label="Changes">
+                <span class="roundel" aria-hidden="true">C</span>
+                <span>Changes</span>
+            </a>
+            <a class="home" href="/">Dino Paškvan</a>
+            <nav aria-label="Changes">
+                <a class="pill" href="/projects/changes/">App</a>
+                <a class="pill" href="/projects/changes/support/" aria-current="page">Support</a>
+                <a class="pill" href="/projects/changes/privacy/">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <header class="doc-head">
+            <h1>Support</h1>
+            <p>Help with Changes for Mac and iPad.</p>
+        </header>
+        <article class="doc">
+            <p>Something not working, or not covered below? Email
+                <a href="mailto:dpaskvan@me.com?subject=Changes%20support">dpaskvan@me.com</a>. It helps to say whether you use the app or the plugin, which host and controller you use, and your Mac or iPad model and system version.</p>
+            <h2>I press a chord and hear nothing</h2>
+            <p>Changes makes no sound of its own. It sends MIDI, so it needs an instrument after it. As a plugin, load it as a MIDI effect on an instrument track. With the standalone app, set an instrument&rsquo;s MIDI input to <strong>Changes Out</strong>, or tick an output in Settings &rsaquo; Ports.</p>
+            <h2>Logic or AUM doesn&rsquo;t list the plugin</h2>
+            <p>Open the Changes app once after installing it: that&rsquo;s when the system registers the plugin. In Logic Pro it&rsquo;s under MIDI FX &rsaquo; Audio Units &rsaquo; Paskvan &rsaquo; Changes. In AUM, add it as a MIDI processor and route its output to an instrument.</p>
+            <h2>How do I use it with Ableton Live?</h2>
+            <p>Live can&rsquo;t load Audio Unit MIDI effects, so use the standalone app. Play into it, then set a MIDI track&rsquo;s input to Changes Out.</p>
+            <h2>My controller doesn&rsquo;t do anything</h2>
+            <p>In the standalone app, check Settings &rsaquo; Ports: by default it listens to every input. Then open Settings &rsaquo; Controller and set the channels your keys and pads send on. Pads are set by note number there, and every knob, fader and encoder can be learned: choose Learn next to a control and move the one you want.</p>
+            <h2>I hear the chord twice</h2>
+            <p>Changes has three streams: the performance (strums, arps and patterns), the bass and the plain chord. In a plugin they all reach the same instrument, so the chord stream is off by default. If you turned it on, turn it off in Settings &rsaquo; MIDI out, or send it to another channel.</p>
+            <h2>Can the bass play a different instrument?</h2>
+            <p>Yes. The bass has its own channel, 2 by default, in Settings &rsaquo; MIDI out. Point an instrument at that channel. In Logic, every stream goes to the track&rsquo;s instrument, so set it up in AUM or with the standalone app.</p>
+            <h2>How do I choose the key from my controller?</h2>
+            <p>Hold the Key Mode pad and press a key. Hold the Min pad as well for a minor key. Tapping the Key Mode pad on its own turns Key Mode on and off.</p>
+            <h2>Drop 2 and Drop 3 sound the same</h2>
+            <p>They do on a three-note chord: Drop 3 needs four notes, so a triad plays as Drop 2. Add a branch, such as m7 or M7, and they differ.</p>
+            <h2>Keyboard shortcuts on the Mac</h2>
+            <p><kbd>1</kbd> to <kbd>4</kbd> hold the chord lines Dim, Min, Maj and Sus. <kbd>5</kbd> to <kbd>8</kbd> hold the branches 6, m7, M7 and 9. The row <kbd>A</kbd> <kbd>W</kbd> <kbd>S</kbd> <kbd>E</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>T</kbd> <kbd>G</kbd> <kbd>Y</kbd> <kbd>H</kbd> <kbd>U</kbd> <kbd>J</kbd> <kbd>K</kbd> plays C up to C.</p>
+            <h2>Does it record or loop?</h2>
+            <p>No. Record the MIDI it sends into your host, where you can edit it.</p>
+            <h2>Credits</h2>
+            <p>Made by Dino Paškvan. The typeface Red Hat Display is used under the <a href="/projects/changes/fonts/RedHatDisplay-OFL.txt">SIL Open Font License</a>.</p>
+        </article>
+    </main>
+
+    <footer class="foot">
+        <div class="wrap">
+            <p><span class="lines-sign" aria-hidden="true"><i style="--c: var(--red)"></i><i style="--c: var(--yellow)"></i><i style="--c: var(--green)"></i><i style="--c: var(--blue)"></i><i style="--c: var(--purple)"></i></span>Change here for all lines</p>
+            <nav aria-label="More">
+                <a href="/projects/changes/support/">Support</a>
+                <a href="/projects/changes/privacy/">Privacy</a>
+                <a href="/">paskvan.eu</a>
+                <small>&copy; 2026 Dino Paškvan</small>
+            </nav>
+        </div>
+    </footer>
+
+</body>
+
+</html>
