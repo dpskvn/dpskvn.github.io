@@ -2,47 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://paskvan.eu/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://paskvan.eu/blog/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://paskvan.eu/projects/walletcast/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://paskvan.eu/projects/walletcast/support/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://paskvan.eu/projects/walletcast/privacy/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://paskvan.eu/projects/svgynths/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://paskvan.eu/projects/lcxl3-bridge/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://paskvan.eu/projects/pathogen/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://paskvan.eu/projects/polybius-iii/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://paskvan.eu/projects/polybius-iii/support/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://paskvan.eu/projects/polybius-iii/privacy/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://paskvan.eu/projects/changes/</loc>
@@ -50,10 +50,14 @@
   </url>
   <url>
     <loc>https://paskvan.eu/projects/changes/support/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://paskvan.eu/projects/changes/privacy/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://paskvan.eu/blog/transit-map-for-harmony/</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
 </urlset>

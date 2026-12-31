@@ -21,6 +21,12 @@ const STATIC_PAGES = [
   "/projects/svgynths/",
   "/projects/lcxl3-bridge/",
   "/projects/pathogen/",
+  "/projects/polybius-iii/",
+  "/projects/polybius-iii/support/",
+  "/projects/polybius-iii/privacy/",
+  "/projects/changes/",
+  "/projects/changes/support/",
+  "/projects/changes/privacy/",
 ];
 
 const formatDate = (date) =>

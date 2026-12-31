@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Transit Map For Harmony | Dino Paškvan</title>
+    <meta name="description" content="Notes on systems and software." />
+    <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
+    <link rel="canonical" href="https://paskvan.eu/blog/transit-map-for-harmony/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="A Transit Map For Harmony | Dino Paškvan" />
+    <meta property="og:description" content="Notes on systems and software." />
+    <meta property="og:url" content="https://paskvan.eu/blog/transit-map-for-harmony/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="A Transit Map For Harmony | Dino Paškvan" />
+    <meta name="twitter:description" content="Notes on systems and software." />
+    <link rel="alternate" type="application/rss+xml" title="Dino Paškvan's Blog" href="/feed.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600&display=swap"
+        rel="stylesheet" />
+    <script>
+        (function () {
+            var t = localStorage.getItem("theme");
+            if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            if (t === "dark") document.documentElement.classList.add("dark");
+        })();
+    </script>
+    <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/">
+                <img class="brand__mark" src="/assets/logo.svg" alt="" width="44" height="44" />
+                <span>
+                    <span class="brand__name">Dino Paškvan</span>
+                    <span class="brand__role">Systems engineer · Developer</span>
+                </span>
+            </a>
+            <nav class="keys" aria-label="Primary">
+                <a class="key" href="/#work">Work</a>
+                <a class="key" href="/blog/" aria-current="page">Writing</a>
+                <a class="key" href="https://github.com/dpskvn" rel="me noopener">GitHub</a>
+                <a class="key" href="https://www.linkedin.com/in/dpaskvan/" rel="me noopener">LinkedIn</a>
+                <button id="theme-toggle" class="key" type="button" aria-label="Toggle dark mode">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 2v8" />
+                        <path d="M18.36 6.64a9 9 0 1 1-12.73 0" />
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap page">
+        <header class="liner-head liner-head--compact">
+            <span class="stripes" aria-hidden="true"></span>
+            <div class="liner-head__body">
+                <div class="liner-head__text">
+                    <p class="eyebrow">Side B &middot; Track B1 &middot; Dec 31, 2026</p>
+                    <h1 class="liner-title">A Transit Map For Harmony</h1>
+                </div>
+            </div>
+        </header>
+
+        <article class="doc rich">
+<h2>Introduction</h2>
+<p>I remember sitting in my friend&#39;s home studio and he was playing a really great melody on his MIDI controller. It hooked you and it certainly required a level of skill to be played. When I told him how much I liked it, he replied: &quot;Man, I really wish I knew how to <em>actually</em> play&quot;. </p>
+<p>I said: &quot;What do you mean? That was playing! It was great!&quot;</p>
+<p>What he meant was: he wished he could do more than pick out a melody, or play a few chords. He wanted to create harmonic content without having to find the right fingering of a chord he didn&#39;t know the name of. He knew what sounded good. He just didn&#39;t have it in his fingers.</p>
+<p>For a very long time, being a &quot;musician&quot; meant there was a bar you had to clear: reading notation and learning theory. At some point these bars disappeared but new ones showed up: you needed to have access to places where music was made. Computers changed all of that. From trackers on the Amiga to affordable DAWs, anyone with an ear could make music from their bedroom.</p>
+<p>And I think that&#39;s a good thing. I can only speak for myself, but music has been a big part of my life: listening to it, playing instruments with other people, recording on my own or learning new things. It&#39;s something I&#39;ve found incredibly relaxing and rewarding. The end result was never that important to me, it was all about the journey.</p>
+<p>Thanks to this hobby of mine, I have interacted with a lot of people who&#39;ve involved themselves in musical activities in one way or another, and I&#39;ve noticed that many who have entered music without formal training and who have built their skills through sampling ultimately ended up playing keyboards. Or at least utilizing them in some way.</p>
+<p>After all, it&#39;s natural. MIDI controllers are cheap, they tend to integrate well with DAWs and they give you a more tactile interaction with your music. You don&#39;t need to know how to <em>play</em> to use one. But you pick up things after a while. Maybe just not as quickly as you&#39;d like.</p>
+<p>And I get it. My primary instrument is guitar. I play keyboards but I don&#39;t <em>think</em> in keys. I think in positions and arpeggios which are caged by strings (I really apologize for the pun). </p>
+<p>I know which notes make up a chord and I <em>can</em> play them on the piano, it&#39;s just that most of the time I don&#39;t actually go for them. I play what&#39;s comfortable and easy, especially when I&#39;m exploring. Having to think slows you down, and sometimes, the melody escapes if you&#39;re not quick enough.</p>
+<h2>Changes</h2>
+<p>This is where Changes comes in. It&#39;s a chord performer made as a macOS and iPad app with an AU you can use in the DAW of your choice. It&#39;s my attempt to lower the barrier to entry for harmony for those who aren&#39;t that skilled and at the same time provide a tool which allows those who are skilled to not have to <em>think</em> too much.</p>
+<p>The way it works, you hit a key and a modifier (I map these to pads on my MIDI controller, but you can also click with your mouse, touch the iPad screen or even use a keyboard) and you get a chord. The modifier picks the chord. If you want to make it even easier, you can use the key mode and pick a key and a scale and you play chords in that scale without having to press the modifiers. You can affect the voicing of a chord by turning an encoder or dragging on the screen. It&#39;s incredibly freeing and can sound very musical.</p>
+<p>Speaking of sound, Changes doesn&#39;t make sound on its own. It&#39;s a MIDI FX, meaning it&#39;s meant to take MIDI input and produce MIDI output which you can then feed into a DAW, a virtual instrument or even a real physical synth.</p>
+<p>To make things more interesting, you have patterns which can be tweaked in various ways. The bass note can be output to a different MIDI channel allowing you to have the bass played by a different instrument and I&#39;m even working on getting some bass patterns into the app.</p>
+<p><img src="/images/changes-ipad.jpg" alt="Transit map for your harmony"></p>
+<p>The name, as you might guess, was inspired by the idea of &quot;playing through changes,&quot; or playing through different chords. Visually, the app shows this as a transit map, showing you your harmonic journey through a progression and at the same time imparting some context about how these chords relate to each other.</p>
+<p>While testing, I&#39;ve played around with it quite a bit and it genuinely let me make music I wouldn&#39;t have otherwise. Your comfort zone suddenly gets a lot bigger when you don&#39;t have to think too much and you experiment more. And in the end, if it feels like cheating, nothing is stopping you from turning Changes off and playing the chords you&#39;ve discovered yourself. After all, the app does show you how.</p>
+<h2>Now what?</h2>
+<p>If this appeals to you at all, the app is available on the iPad App Store and will soon be available on the macOS App Store, too. One purchase gets you both versions if you decide to buy it and I&#39;m keeping the price at a low $1.99. </p>
+<p>If you like it, let me know. If you don&#39;t like it, let me know. I&#39;d love to be able to improve it.</p>
+<p>Now go make some music.</p>
+
+                    <p class="tags">music &middot; ios &middot; macos &middot; au</p>
+        </article>
+
+        <nav class="trackbar" aria-label="Writing">
+            <a class="key" href="/blog/">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 6v12l-8-6zM21 6v12l-8-6z" /></svg>Side B
+            </a>
+        </nav>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>&copy; 2026 Dino Paškvan</span>
+            <a href="/feed.xml">RSS</a>
+        </div>
+    </footer>
+    <script src="/assets/site.js" defer></script>
+</body>
+
+</html>
