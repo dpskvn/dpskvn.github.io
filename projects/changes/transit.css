@@ -101,6 +101,8 @@ a.pill[aria-current]:hover { background: var(--ink); color: var(--paper); }
 .lede { font-size: 1.3rem; line-height: 1.45; font-weight: 500; margin: 0; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin-top: 1.25rem; }
 .status-pill { border-style: dashed; cursor: default; }
+.store-badge { display: inline-flex; border-radius: 8px; }
+.store-badge img { display: block; height: 44px; width: auto; }
 
 .button {
     display: inline-flex;
