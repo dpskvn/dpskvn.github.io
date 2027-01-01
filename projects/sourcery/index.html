@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sourcery | Dino Paškvan</title>
+    <meta name="description" content="View the HTML, CSS and JavaScript of any web page on iPhone and iPad. From Safari's share sheet or the app, with a diff of what scripts changed, on-device validation and a live console." />
+    <link rel="icon" type="image/png" href="/projects/sourcery/icon.png" />
+    <link rel="icon" type="image/png" href="/projects/sourcery/icon-dark.png" media="(prefers-color-scheme: dark)" />
+    <link rel="apple-touch-icon" href="/projects/sourcery/icon.png" />
+    <meta name="apple-itunes-app" content="app-id=924925257" />
+    <link rel="canonical" href="https://paskvan.eu/projects/sourcery/" />
+    <meta name="theme-color" content="#F6F3FC" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0F0B1C" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sourcery" />
+    <meta property="og:description" content="View source on iPhone and iPad. The HTML a server sent, the page its scripts built, and the difference." />
+    <meta property="og:url" content="https://paskvan.eu/projects/sourcery/" />
+    <meta property="og:image" content="https://paskvan.eu/projects/sourcery/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sourcery" />
+    <meta name="twitter:description" content="View source on iPhone and iPad. The HTML a server sent, the page its scripts built, and the difference." />
+    <meta name="twitter:image" content="https://paskvan.eu/projects/sourcery/og.jpg" />
+    <link rel="alternate" type="application/rss+xml" title="Dino Paškvan's Blog" href="/feed.xml" />
+    <link rel="stylesheet" href="/projects/sourcery/sourcery.css" />
+</head>
+
+<body>
+    <header class="bar">
+        <div class="wrap">
+            <a class="mark" href="/projects/sourcery/" aria-label="Sourcery">
+                <img src="/projects/sourcery/icon.png" width="32" height="32" alt="" />
+                <span>Sourcery</span>
+            </a>
+            <a class="home" href="/">Dino Paškvan</a>
+            <nav aria-label="Sourcery">
+                <a class="pill" href="/projects/sourcery/" aria-current="page">App</a>
+                <a class="pill" href="/projects/sourcery/support/">Support</a>
+                <a class="pill" href="/projects/sourcery/privacy/">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="wrap hero" aria-labelledby="title">
+            <div>
+                <p class="eyebrow">view-source: for iPhone and iPad</p>
+                <h1 class="title" id="title"><img src="/projects/sourcery/icon.png" width="80" height="80" alt="" />Sourcery</h1>
+                <p class="lede">Read the HTML, CSS and JavaScript behind any web page. Share a page from Safari, or type an address, and <strong>see what the server actually sent</strong>, what the scripts did with it, and every file it pulled in.</p>
+                <div class="actions">
+                    <a class="store-badge" href="https://apps.apple.com/app/id924925257"><img src="/projects/sourcery/app-store-badge.svg" width="132" height="44" alt="Download on the App Store" /></a>
+                    <a class="button" href="#modes">What it shows you</a>
+                </div>
+                <p class="since">On the App Store since 2014. Version 3 is a rewrite for iOS 26.</p>
+            </div>
+
+            <figure class="trick" data-trick>
+                <div class="trick__glow" aria-hidden="true"></div>
+                <div class="device">
+                    <div class="screen" data-screen>
+                        <div class="screen__bar">
+                            <div class="screen__title"><b>Northwind Coffee</b><span>northwind.example</span></div>
+                            <div class="segments" role="group" aria-label="Show">
+                                <button type="button" data-show="page" aria-pressed="true">Page</button>
+                                <button type="button" data-show="source" aria-pressed="false">Source</button>
+                            </div>
+                        </div>
+
+                        <div class="layer page" data-page>
+                            <div class="page__nav"><i>&lt;&gt;</i><span>Shop</span><span>Journal</span></div>
+                            <div class="page__hero">
+                                <h3>Fresh roasts, every week</h3>
+                                <p>Small-batch coffee from farms we know by name.</p>
+                                <b>Shop this week&rsquo;s roast</b>
+                            </div>
+                            <div class="page__cards">
+                                <div><strong>Ethiopia Guji</strong>Peach, jasmine, honey</div>
+                                <div><strong>Colombia Huila</strong>Red apple, caramel</div>
+                                <div><strong>Kenya Nyeri</strong>Blackcurrant, grapefruit</div>
+                            </div>
+                        </div>
+
+                        <div class="layer source" data-source aria-hidden="true">
+<pre class="code"><span><span class="k">&lt;!doctype html&gt;</span></span><span>&lt;<span class="t">html</span> <span class="a">lang</span>=<span class="s">"en"</span>&gt;</span><span>&lt;<span class="t">head</span>&gt;</span><span>  &lt;<span class="t">title</span>&gt;Northwind Coffee&lt;/<span class="t">title</span>&gt;</span><span>  &lt;<span class="t">link</span> <span class="a">rel</span>=<span class="s">"stylesheet"</span> <span class="a">href</span>=<span class="s">"/shop.css"</span>&gt;</span><span>&lt;/<span class="t">head</span>&gt;</span><span>&lt;<span class="t">body</span>&gt;</span><span>  &lt;<span class="t">nav</span>&gt;&lt;<span class="t">a</span> <span class="a">href</span>=<span class="s">"/shop"</span>&gt;Shop&lt;/<span class="t">a</span>&gt; &lt;<span class="t">a</span> <span class="a">href</span>=<span class="s">"/journal"</span>&gt;Journal&lt;/<span class="t">a</span>&gt;&lt;/<span class="t">nav</span>&gt;</span><span>  &lt;<span class="t">section</span> <span class="a">class</span>=<span class="s">"hero"</span>&gt;</span><span>    &lt;<span class="t">h1</span>&gt;Fresh roasts, every week&lt;/<span class="t">h1</span>&gt;</span><span>    &lt;<span class="t">p</span>&gt;Small-batch coffee from farms we know by name.&lt;/<span class="t">p</span>&gt;</span><span>    &lt;<span class="t">a</span> <span class="a">class</span>=<span class="s">"button"</span> <span class="a">href</span>=<span class="s">"/shop"</span>&gt;Shop this week&rsquo;s roast&lt;/<span class="t">a</span>&gt;</span><span>  &lt;/<span class="t">section</span>&gt;</span><span class="jump">  &lt;<span class="t">section</span> <span class="a">id</span>=<span class="s">"products"</span> <span class="a">class</span>=<span class="s">"grid"</span>&gt;&lt;/<span class="t">section</span>&gt;</span><span>  &lt;<span class="t">script</span> <span class="a">src</span>=<span class="s">"/shop.js"</span> <span class="a">defer</span>&gt;&lt;/<span class="t">script</span>&gt;</span><span>&lt;/<span class="t">body</span>&gt;</span><span>&lt;/<span class="t">html</span>&gt;</span></pre>
+                        </div>
+
+                        <button class="wand" type="button" data-wand>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 15 9" /><path d="m15 9 2-2" /><path d="M18 2.5v3M16.5 4h3M20.5 9v2M19.5 10h2M12 3v1.6M11.2 3.8h1.6" /></svg>
+                            <span data-wand-label>View Source</span>
+                        </button>
+                        <div class="sparks" data-sparks aria-hidden="true"></div>
+                    </div>
+                </div>
+                <figcaption>The coffee cards aren&rsquo;t in the HTML at all. Line 14 is an empty section, and a script fills it in later. That gap is what Rendered and Changes are for.</figcaption>
+            </figure>
+        </section>
+
+        <section class="part" id="modes" aria-labelledby="modes-head">
+            <div class="wrap">
+                <span class="tag" aria-hidden="true">&lt;section id="modes"&gt;</span>
+                <h2 id="modes-head">What the server sent, and what you got</h2>
+                <p class="intro">On plenty of sites those are two different pages. Sourcery keeps them apart, so you can look at either one and see exactly where they stop agreeing.</p>
+                <div class="modes">
+                    <div class="mode">
+                        <h3>Original</h3>
+                        <p>The HTML as it came over the wire, before a single script got to it.</p>
+                        <pre aria-hidden="true"><span>&lt;<span class="t">section</span> <span class="a">id</span>=<span class="s">"products"</span>&gt;</span><span>&lt;/<span class="t">section</span>&gt;</span></pre>
+                    </div>
+                    <div class="mode">
+                        <h3>Rendered</h3>
+                        <p>The page once its scripts have run, taken from a real WebKit view.</p>
+                        <pre aria-hidden="true"><span>&lt;<span class="t">section</span> <span class="a">id</span>=<span class="s">"products"</span>&gt;</span><span>  &lt;<span class="t">article</span> <span class="a">class</span>=<span class="s">"card"</span>&gt;</span><span>    &lt;<span class="t">h2</span>&gt;Ethiopia Guji&lt;/<span class="t">h2</span>&gt;</span></pre>
+                    </div>
+                    <div class="mode">
+                        <h3>Changes</h3>
+                        <p>A diff of the two, line by line. Good for finding out where that extra <code>div</code> came from.</p>
+                        <pre aria-hidden="true"><span class="hunk">@@ -36,2 +36,12 @@</span><span class="minus">-&lt;section id="products"&gt;&lt;/section&gt;</span><span class="plus">+&lt;section id="products"&gt;</span><span class="plus">+  &lt;article class="card"&gt;</span></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="part" aria-labelledby="files-head">
+            <div class="wrap split">
+                <div>
+                    <span class="tag" aria-hidden="true">&lt;link rel="stylesheet"&gt;</span>
+                    <h2 id="files-head">Every file a page drags in</h2>
+                    <p class="intro">Tap Files for the stylesheets, scripts, images and fonts, with their sizes.</p>
+                    <p>Inline <code>&lt;script&gt;</code> and <code>&lt;style&gt;</code> blocks get entries of their own, so the one script you care about isn&rsquo;t buried on line 4,000 of the page. Images and fonts open as previews, and you can filter the list when a news site turns out to load ninety scripts.</p>
+                    <p><strong>Minified code?</strong> Turn on Format Code and it&rsquo;s laid out again, one statement per line. <strong>Response Info</strong> has the status, content type, encoding and every header the server sent back.</p>
+                </div>
+                <div class="phone"><img src="/projects/sourcery/screens/iphone-files.jpg" width="506" height="1100" loading="lazy" alt="Sourcery on an iPhone with the Files sheet open over a page's source. It lists the page itself, its stylesheet and its scripts." /></div>
+            </div>
+        </section>
+
+        <section class="part" aria-labelledby="validate-head">
+            <div class="wrap split split--flip">
+                <div>
+                    <span class="tag" aria-hidden="true">&lt;!-- checked on this device --&gt;</span>
+                    <h2 id="validate-head">A validator that works in airplane mode</h2>
+                    <p class="intro">Validate runs <a href="https://html-validate.org">html-validate</a> on the phone itself, with its standard rules and its accessibility rules.</p>
+                    <ul class="messages" aria-label="Examples of what it finds">
+                        <li><i aria-hidden="true"></i><b>Duplicate ID "products"</b><small>Line 32 · no-dup-id</small></li>
+                        <li><i aria-hidden="true"></i><b>Stray end tag &lsquo;&lt;/p&gt;&rsquo;</b><small>Line 35 · close-order</small></li>
+                        <li class="warn"><i aria-hidden="true"></i><b>&lt;img&gt; is missing required "alt" attribute</b><small>Line 33 · wcag/h37</small></li>
+                    </ul>
+                    <p style="margin-top: 1.4rem">Errors mean the HTML is actually broken. Warnings are accessibility problems. Tap a message and the code scrolls to that line and marks it, and if you touch and hold one, it&rsquo;ll take you to a page explaining the rule.</p>
+                    <p>Earlier versions uploaded your page to a validator on the web. This one doesn&rsquo;t send anything anywhere, which is nice when the page in question lives on a staging server.</p>
+                </div>
+                <div class="phone"><img src="/projects/sourcery/screens/iphone-validate.jpg" width="506" height="1100" loading="lazy" alt="The Validation sheet on an iPhone: two errors, a duplicate ID and a stray end tag, and two warnings, an image without alt text and a button without a type." /></div>
+            </div>
+        </section>
+
+        <section class="part" aria-labelledby="lab-head">
+            <div class="wrap">
+                <div class="split">
+                    <div>
+                        <span class="tag" aria-hidden="true">&lt;script&gt;</span>
+                        <h2 id="lab-head">Poke at the live page</h2>
+                        <p class="intro">The Lab opens the page in its own little browser, with a console underneath.</p>
+                        <p>Type some JavaScript and the result shows up straight away, without a <code>console.log</code>. The page&rsquo;s own logs and errors land there too. Switch to CSS to try a style on the live page and see if it sticks.</p>
+                        <p>The Lab uses a private session, so whatever it loads is gone once you close it. With a Mac nearby, Safari&rsquo;s Web Inspector can attach to it as well.</p>
+                    </div>
+                    <pre class="console"><span class="in">document.querySelectorAll('.card h2').length</span><span class="out">3</span><span class="in">[...document.querySelectorAll('.card h2')].map(h =&gt; h.textContent)</span><span class="out">["Ethiopia Guji", "Colombia Huila", "Kenya Nyeri"]</span><span class="log">Rendered 3 products</span></pre>
+                </div>
+                <figure class="wide-shot">
+                    <div class="tablet"><img src="/projects/sourcery/screens/duo-lab.jpg" width="1800" height="1266" loading="lazy" alt="The Lab on iPhone Duo's inner display: recent pages in a sidebar, the live coffee shop page, and the console below it listing the three coffees." /></div>
+                    <figcaption>On iPhone Duo&rsquo;s inner display the console sits under the page instead of in a sheet. Hold it half open like a tiny laptop and the page gets the top half, the tools the bottom.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="part" aria-labelledby="ways-head">
+            <div class="wrap">
+                <span class="tag" aria-hidden="true">&lt;a href="sourcery://"&gt;</span>
+                <h2 id="ways-head">Get to it from wherever you are</h2>
+                <div class="ways">
+                    <div class="way">
+                        <h3>Safari</h3>
+                        <p>Tap Share, then View Source. The extension reads the page the way Safari has it, so pages you&rsquo;re signed in to come through as you see them.</p>
+                    </div>
+                    <div class="way">
+                        <h3>Shortcuts</h3>
+                        <p>There are two actions. View Page Source opens a page in the app, and Get Page Source hands the HTML to the next step of your shortcut.</p>
+                    </div>
+                    <div class="way">
+                        <h3>Links</h3>
+                        <p>Anything that can open a URL can open Sourcery: <code>sourcery://view?url=https://example.com</code></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="part" aria-labelledby="screens-head">
+            <div class="wrap">
+                <span class="tag" aria-hidden="true">&lt;img srcset&gt;</span>
+                <h2 id="screens-head">iPhone, iPad, and both screens of a Duo</h2>
+                <p class="intro">Code is drawn natively, with Tree-sitter grammars doing the colouring, so even a page the size of a long Wikipedia article scrolls without a fight. It follows your text size and dark mode, and Find is the same find bar you know from Safari.</p>
+                <div class="gallery">
+                    <figure>
+                        <div class="phone"><img src="/projects/sourcery/screens/iphone-source.jpg" width="506" height="1100" loading="lazy" alt="A page's HTML on an iPhone, formatted, with line numbers and syntax colours." /></div>
+                        <figcaption>Formatted, with line numbers</figcaption>
+                    </figure>
+                    <figure>
+                        <div class="phone"><img src="/projects/sourcery/screens/iphone-changes.jpg" width="506" height="1100" loading="lazy" alt="The Changes view on an iPhone: a diff with removed lines in red and the product cards a script added in green." /></div>
+                        <figcaption>Changes, in red and green</figcaption>
+                    </figure>
+                    <figure>
+                        <div class="phone"><img src="/projects/sourcery/screens/iphone-dark.jpg" width="506" height="1100" loading="lazy" alt="The same source in dark mode." /></div>
+                        <figcaption>And in the dark</figcaption>
+                    </figure>
+                </div>
+                <figure class="wide-shot">
+                    <div class="tablet"><img src="/projects/sourcery/screens/duo-source.jpg" width="1800" height="1266" loading="lazy" alt="Sourcery on iPhone Duo's inner display, with recent pages in a sidebar next to the source." /></div>
+                    <figcaption>Opened up, the Duo keeps your recent pages next to the code. The file list stays beside it too, instead of popping over the code.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="part" aria-labelledby="details-head">
+            <div class="wrap">
+                <span class="tag" aria-hidden="true">HTTP/1.1 200 OK</span>
+                <h2 id="details-head">Response headers</h2>
+                <dl class="headers">
+                    <dt>Requires</dt>
+                    <dd>iOS 26 or iPadOS 26, or later</dd>
+                    <dt>Runs-On</dt>
+                    <dd>iPhone, iPad and iPhone Duo, plus Macs with Apple silicon as an iPad app</dd>
+                    <dt>Reads</dt>
+                    <dd>HTML, CSS and JavaScript, with previews for images and fonts</dd>
+                    <dt>Validates</dt>
+                    <dd>HTML, on the device, with html-validate&rsquo;s standard and accessibility rules</dd>
+                    <dt>Since</dt>
+                    <dd>October 2014, when it first ran on iOS 8. Version 3.0 is on its way.</dd>
+                    <dt>Privacy</dt>
+                    <dd>No accounts, ads, analytics or tracking. Your history stays on your device. <a href="/projects/sourcery/privacy/">Privacy policy</a></dd>
+                    <dt>Help</dt>
+                    <dd><a href="/projects/sourcery/support/">Support and common questions</a></dd>
+                </dl>
+            </div>
+        </section>
+    </main>
+
+    <footer class="foot">
+        <div class="wrap">
+            <p>&lt;/html&gt;</p>
+            <nav aria-label="More">
+                <a href="/projects/sourcery/support/">Support</a>
+                <a href="/projects/sourcery/privacy/">Privacy</a>
+                <a href="/">paskvan.eu</a>
+                <small>&copy; 2014&ndash;2027 Dino Paškvan</small>
+            </nav>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            var trick = document.querySelector("[data-trick]");
+            var screen = trick.querySelector("[data-screen]");
+            var source = trick.querySelector("[data-source]");
+            var page = trick.querySelector("[data-page]");
+            var wand = trick.querySelector("[data-wand]");
+            var label = trick.querySelector("[data-wand-label]");
+            var sparks = trick.querySelector("[data-sparks]");
+            var segments = trick.querySelectorAll("[data-show]");
+            var still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+            var STAR = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 1 3.1 7 7.6.7-5.7 5 1.7 7.5L12 17.3 5.3 21.2 7 13.7l-5.7-5 7.6-.7z"/></svg>';
+            var touched = false;
+
+            // The source grows out of the wand, so the reveal starts from wherever the button is.
+            function origin() {
+                var s = screen.getBoundingClientRect(), w = wand.getBoundingClientRect();
+                source.style.setProperty("--x", (w.left + w.width / 2 - s.left) + "px");
+                source.style.setProperty("--y", (w.top + w.height / 2 - s.top) + "px");
+            }
+
+            function burst() {
+                if (still) return;
+                var s = screen.getBoundingClientRect(), w = wand.getBoundingClientRect();
+                var x = w.left + 22 - s.left, y = w.top + w.height / 2 - s.top;
+                for (var i = 0; i < 9; i++) {
+                    var star = document.createElement("span");
+                    star.innerHTML = STAR;
+                    var el = star.firstChild;
+                    var angle = -Math.PI / 2 + (Math.random() - 0.5) * 2.4;
+                    var reach = 50 + Math.random() * 70;
+                    el.style.left = x + "px";
+                    el.style.top = y + "px";
+                    el.style.setProperty("--dx", Math.cos(angle) * reach + "px");
+                    el.style.setProperty("--dy", Math.sin(angle) * reach + "px");
+                    el.style.animationDelay = Math.random() * 0.15 + "s";
+                    sparks.appendChild(el);
+                    setTimeout(function (node) { node.remove(); }.bind(null, el), 1300);
+                }
+            }
+
+            function show(what) {
+                var toSource = what === "source";
+                if (trick.classList.contains("is-source") === toSource) return;
+                origin();
+                trick.classList.toggle("is-source", toSource);
+                source.setAttribute("aria-hidden", String(!toSource));
+                page.setAttribute("aria-hidden", String(toSource));
+                label.textContent = toSource ? "View Page" : "View Source";
+                segments.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.show === what)); });
+                if (toSource) burst();
+            }
+
+            wand.addEventListener("click", function () {
+                touched = true;
+                show(trick.classList.contains("is-source") ? "page" : "source");
+            });
+            segments.forEach(function (b) {
+                b.addEventListener("click", function () { touched = true; show(b.dataset.show); });
+            });
+
+            // Do the trick once by itself, the first time the page is on screen, unless someone got there first.
+            if (!still && "IntersectionObserver" in window) {
+                var seen = new IntersectionObserver(function (entries) {
+                    if (!entries[0].isIntersecting) return;
+                    seen.disconnect();
+                    setTimeout(function () { if (!touched) show("source"); }, 1800);
+                }, { threshold: 0.6 });
+                seen.observe(trick);
+            }
+        })();
+    </script>
+</body>
+
+</html>

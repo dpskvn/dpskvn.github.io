@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sourcery Support | Dino Paškvan</title>
+    <meta name="description" content="Help with Sourcery for iPhone and iPad: the Safari extension, signed-in pages, formatting, validation and the Lab." />
+    <link rel="icon" type="image/png" href="/projects/sourcery/icon.png" />
+    <link rel="icon" type="image/png" href="/projects/sourcery/icon-dark.png" media="(prefers-color-scheme: dark)" />
+    <link rel="apple-touch-icon" href="/projects/sourcery/icon.png" />
+    <link rel="canonical" href="https://paskvan.eu/projects/sourcery/support/" />
+    <meta name="theme-color" content="#F6F3FC" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0F0B1C" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sourcery Support" />
+    <meta property="og:description" content="Help with Sourcery for iPhone and iPad: the Safari extension, signed-in pages, formatting, validation and the Lab." />
+    <meta property="og:url" content="https://paskvan.eu/projects/sourcery/support/" />
+    <meta property="og:image" content="https://paskvan.eu/projects/sourcery/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sourcery Support" />
+    <meta name="twitter:description" content="Help with Sourcery for iPhone and iPad: the Safari extension, signed-in pages, formatting, validation and the Lab." />
+    <meta name="twitter:image" content="https://paskvan.eu/projects/sourcery/og.jpg" />
+    <link rel="alternate" type="application/rss+xml" title="Dino Paškvan's Blog" href="/feed.xml" />
+    <link rel="stylesheet" href="/projects/sourcery/sourcery.css" />
+</head>
+
+<body>
+    <header class="bar">
+        <div class="wrap">
+            <a class="mark" href="/projects/sourcery/" aria-label="Sourcery">
+                <img src="/projects/sourcery/icon.png" width="32" height="32" alt="" />
+                <span>Sourcery</span>
+            </a>
+            <a class="home" href="/">Dino Paškvan</a>
+            <nav aria-label="Sourcery">
+                <a class="pill" href="/projects/sourcery/">App</a>
+                <a class="pill" href="/projects/sourcery/support/" aria-current="page">Support</a>
+                <a class="pill" href="/projects/sourcery/privacy/">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <header class="doc-head">
+            <p class="eyebrow">&lt;!-- help --&gt;</p>
+            <h1>Support</h1>
+            <p>Help with Sourcery for iPhone and iPad.</p>
+        </header>
+        <article class="doc">
+            <p>Stuck on something that isn&rsquo;t here? Email
+                <a href="mailto:dpaskvan@me.com?subject=Sourcery%20support">dpaskvan@me.com</a>. The address of the page you were looking at helps a lot, along with your device and iOS version.</p>
+
+            <h2>View Source isn&rsquo;t in Safari&rsquo;s share sheet</h2>
+            <p>Open Sourcery once after installing it. Then, in Safari, tap Share and scroll to the bottom of the list. If View Source still isn&rsquo;t there, tap <strong>Edit Actions</strong> and add it. You can move it up to the top while you&rsquo;re in there.</p>
+
+            <h2>A page looks different from the one in Safari</h2>
+            <p>When you type an address into the app, Sourcery downloads the page itself, without Safari&rsquo;s cookies. A site you&rsquo;re signed in to will show Sourcery the signed-out version, and some sites send different HTML to different browsers. To see the page exactly as Safari has it, open it in Safari and use View Source from the share sheet.</p>
+
+            <h2>Original and Rendered look the same</h2>
+            <p>Then the page&rsquo;s scripts don&rsquo;t change its HTML, and that&rsquo;s fine. Plenty of sites are plain HTML from the server, and for those Changes simply says there are no differences. Settings lets you pick which of the two Sourcery shows first.</p>
+
+            <h2>The code is one enormous line</h2>
+            <p>It&rsquo;s probably minified. Open View Options and turn on <strong>Format Code</strong>, or turn it on for every page in Settings. <strong>Wrap Lines</strong> is there too. With wrapping off, a line longer than the view can comfortably draw is folded onto extra rows, so scrolling stays smooth on big pages.</p>
+
+            <h2>The text is too small, or too big</h2>
+            <p>Code follows your text size. Change it in Settings &rsaquo; Display &amp; Brightness &rsaquo; Text Size, or in Control Center.</p>
+
+            <h2>Where did the Validate button go?</h2>
+            <p>It only shows up for HTML. Stylesheets, scripts, images and fonts can&rsquo;t be validated, so the button goes away when you open one of them. Validation itself runs on your device, so it works without a connection too.</p>
+
+            <h2>What&rsquo;s the difference between errors and warnings?</h2>
+            <p>Errors are HTML that&rsquo;s actually broken, such as a duplicate <code>id</code> or an end tag with nothing to close. Warnings are about accessibility, such as an image with no <code>alt</code> text. Touch and hold any message and choose <strong>About This Rule</strong> to read the rule&rsquo;s own documentation.</p>
+
+            <h2>Can I use Safari&rsquo;s Web Inspector with the Lab?</h2>
+            <p>Yes. On your iPhone or iPad, turn on Settings &rsaquo; Apps &rsaquo; Safari &rsaquo; Advanced &rsaquo; Web Inspector. Connect it to a Mac, open the page in the Lab, and pick it from Safari&rsquo;s Develop menu on the Mac.</p>
+
+            <h2>How do I clear my history?</h2>
+            <p>Settings &rsaquo; Clear History. It&rsquo;s shared with the Safari extension, so that clears both. Sourcery keeps the 200 most recent pages and drops older ones by itself.</p>
+
+            <h2>Does it run on a Mac?</h2>
+            <p>On a Mac with Apple silicon, yes. Find it in the Mac App Store under iPhone &amp; iPad apps.</p>
+
+            <h2>Credits</h2>
+            <p>Made by Dino Paškvan. Sourcery uses <a href="https://github.com/simonbs/Runestone">Runestone</a> and <a href="https://tree-sitter.github.io">Tree-sitter</a> to draw code, <a href="https://beautifier.io">js-beautify</a> to format it and <a href="https://html-validate.org">html-validate</a> to check it. Their licences are in the app under Settings &rsaquo; Acknowledgements.</p>
+        </article>
+    </main>
+
+    <footer class="foot">
+        <div class="wrap">
+            <p>&lt;/html&gt;</p>
+            <nav aria-label="More">
+                <a href="/projects/sourcery/">Sourcery</a>
+                <a href="/projects/sourcery/privacy/">Privacy</a>
+                <a href="/">paskvan.eu</a>
+                <small>&copy; 2014&ndash;2027 Dino Paškvan</small>
+            </nav>
+        </div>
+    </footer>
+</body>
+
+</html>
